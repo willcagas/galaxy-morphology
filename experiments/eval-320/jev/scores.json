@@ -1,0 +1,175 @@
+{
+  "answer_key_sha256": "d5338450804f9ae50274adbe01ed168c998cbb2df8dd713ffa193b8c04f24ee7",
+  "brier": "Per-galaxy sum of eight squared probability errors, averaged across galaxies. Lower is better.",
+  "input_manifest_sha256": "d1e89eb03f764664431675779995a8784ba8c47f12ee79d71f9608cb3b57818a",
+  "jev_eval_run_ids": [
+    "evr_73f8c37cdc6a442c8830612f493ee0dd",
+    "evr_795468a195754f04b355e843524e1c76"
+  ],
+  "jev_results_digest_sha256": "94dc2b0ecd7f3b554c3421a28a41950adec3d32b017e15fac0878c408effcf0f",
+  "model": "typesafe/jev-1.14",
+  "models": {
+    "base_qwen": {
+      "accuracy": 0.284375,
+      "by_class": {
+        "A": {
+          "correct": 27,
+          "n": 53
+        },
+        "B": {
+          "correct": 14,
+          "n": 40
+        },
+        "C": {
+          "correct": 10,
+          "n": 57
+        },
+        "D": {
+          "correct": 28,
+          "n": 37
+        },
+        "E": {
+          "correct": 0,
+          "n": 47
+        },
+        "F": {
+          "correct": 1,
+          "n": 43
+        },
+        "G": {
+          "correct": 5,
+          "n": 35
+        },
+        "H": {
+          "correct": 6,
+          "n": 8
+        }
+      },
+      "correct": 91,
+      "mean_brier": 0.9681765292929956
+    },
+    "jev": {
+      "accuracy": 0.3375,
+      "by_class": {
+        "A": {
+          "correct": 52,
+          "n": 53
+        },
+        "B": {
+          "correct": 2,
+          "n": 40
+        },
+        "C": {
+          "correct": 22,
+          "n": 57
+        },
+        "D": {
+          "correct": 22,
+          "n": 37
+        },
+        "E": {
+          "correct": 0,
+          "n": 47
+        },
+        "F": {
+          "correct": 5,
+          "n": 43
+        },
+        "G": {
+          "correct": 4,
+          "n": 35
+        },
+        "H": {
+          "correct": 1,
+          "n": 8
+        }
+      },
+      "correct": 108,
+      "mean_brier": 0.910204375
+    },
+    "trained_qwen": {
+      "accuracy": 0.675,
+      "by_class": {
+        "A": {
+          "correct": 46,
+          "n": 53
+        },
+        "B": {
+          "correct": 19,
+          "n": 40
+        },
+        "C": {
+          "correct": 44,
+          "n": 57
+        },
+        "D": {
+          "correct": 30,
+          "n": 37
+        },
+        "E": {
+          "correct": 30,
+          "n": 47
+        },
+        "F": {
+          "correct": 28,
+          "n": 43
+        },
+        "G": {
+          "correct": 13,
+          "n": 35
+        },
+        "H": {
+          "correct": 6,
+          "n": 8
+        }
+      },
+      "correct": 216,
+      "mean_brier": 0.48184459053483797
+    }
+  },
+  "n": 320,
+  "paired": {
+    "base_qwen": {
+      "accuracy_difference_paired_95_pp": [
+        -0.3125,
+        11.25
+      ],
+      "accuracy_difference_pp": 5.3125,
+      "both_correct": 55,
+      "both_wrong": 176,
+      "exact_paired_two_sided_p": 0.08932073673118934,
+      "mean_brier_difference": -0.05797215429299548,
+      "mean_brier_difference_paired_95": [
+        -0.1238099341189935,
+        0.009276086490227795
+      ],
+      "only_jev_correct": 53,
+      "only_reference_correct": 36
+    },
+    "trained_qwen": {
+      "accuracy_difference_paired_95_pp": [
+        -40.0,
+        -27.187499999999996
+      ],
+      "accuracy_difference_pp": -33.75,
+      "both_correct": 90,
+      "both_wrong": 86,
+      "exact_paired_two_sided_p": 3.812331255118886e-21,
+      "mean_brier_difference": 0.4283597844651621,
+      "mean_brier_difference_paired_95": [
+        0.36168435271278154,
+        0.49553343587208665
+      ],
+      "only_jev_correct": 18,
+      "only_reference_correct": 126
+    }
+  },
+  "paired_intervals": "20,000 matched-galaxy bootstrap resamples. Differences are Jev minus reference.",
+  "preprocessing": "224x224 RGB source centered in a 280x280 black canvas for Jev.",
+  "qwen_checkpoint": "cpt_d14dc0c9-652a-4915-a336-71d53484c59e",
+  "qwen_result_sha256": {
+    "base_qwen": "fc4f2d9ab3a379183783529701f5b10951e6477a20aabbf5aff90f79a0591884",
+    "trained_qwen": "0db2ab15d66681889ae1810d5eee0e7e1dba9e8cb81f5f48c4a6c81b439642ef"
+  },
+  "scope": "One additional zero-shot comparator on the previously scored 320 Galaxy Zoo 2 images."
+}

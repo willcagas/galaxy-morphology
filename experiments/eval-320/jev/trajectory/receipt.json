@@ -1,0 +1,20 @@
+{
+  "count": 320,
+  "estimated_inference_usd": 0.0126443226,
+  "eval_run_ids": [
+    "evr_73f8c37cdc6a442c8830612f493ee0dd",
+    "evr_795468a195754f04b355e843524e1c76"
+  ],
+  "input_tokens": 231581,
+  "input_usd_per_million": 0.0546,
+  "manifest_sha256": "acf506c34bbc61ee147d224512f0d83aef7c7baed1ce79b06e47a41377aaa696",
+  "model": "typesafe/jev-1.14",
+  "output_tokens": 24000,
+  "posted_usd": null,
+  "posted_usd_by_run": {
+    "evr_73f8c37cdc6a442c8830612f493ee0dd": null,
+    "evr_795468a195754f04b355e843524e1c76": null
+  },
+  "results_digest_sha256": "94dc2b0ecd7f3b554c3421a28a41950adec3d32b017e15fac0878c408effcf0f",
+  "source_digest": "5481e4e0fd4df695b18255557a76b336277d5457ae066d100ad5e514fecaf7c2"
+}

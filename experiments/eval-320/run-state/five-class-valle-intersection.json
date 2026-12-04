@@ -1,0 +1,209 @@
+{
+  "asset_join_sha256": "d5338450804f9ae50274adbe01ed168c998cbb2df8dd713ffa193b8c04f24ee7",
+  "cached_predictions": 320,
+  "cases": [
+    {
+      "external_cnn": "spiral",
+      "external_label": "spiral",
+      "id": "h-8c21d1e0fcc65e19",
+      "qwen": "spiral",
+      "source_asset_id": "291216"
+    },
+    {
+      "external_cnn": "spiral",
+      "external_label": "spiral",
+      "id": "h-bc50ca8fb145388e",
+      "qwen": "spiral",
+      "source_asset_id": "131329"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-d6612937d7f9e4d2",
+      "qwen": "completely_round",
+      "source_asset_id": "35190"
+    },
+    {
+      "external_cnn": "cigar",
+      "external_label": "cigar",
+      "id": "h-200ccf674928e4e3",
+      "qwen": "cigar",
+      "source_asset_id": "237548"
+    },
+    {
+      "external_cnn": "in_between",
+      "external_label": "in_between",
+      "id": "h-4b3f571f81b6483a",
+      "qwen": "in_between",
+      "source_asset_id": "139083"
+    },
+    {
+      "external_cnn": "in_between",
+      "external_label": "in_between",
+      "id": "h-1f7b5da6b9a620f2",
+      "qwen": "in_between",
+      "source_asset_id": "207130"
+    },
+    {
+      "external_cnn": "in_between",
+      "external_label": "in_between",
+      "id": "h-7d55019eea256ec0",
+      "qwen": "in_between",
+      "source_asset_id": "166174"
+    },
+    {
+      "external_cnn": "in_between",
+      "external_label": "spiral",
+      "id": "h-2552cdb6f9e1f968",
+      "qwen": "spiral",
+      "source_asset_id": "293908"
+    },
+    {
+      "external_cnn": "spiral",
+      "external_label": "spiral",
+      "id": "h-90d15956bc1bd07f",
+      "qwen": "spiral",
+      "source_asset_id": "49829"
+    },
+    {
+      "external_cnn": "cigar",
+      "external_label": "cigar",
+      "id": "h-136663df6c5fcfee",
+      "qwen": "edgeon",
+      "source_asset_id": "128252"
+    },
+    {
+      "external_cnn": "spiral",
+      "external_label": "spiral",
+      "id": "h-21ca2c97f1acd916",
+      "qwen": "spiral",
+      "source_asset_id": "213431"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-02407dda529932c2",
+      "qwen": "completely_round",
+      "source_asset_id": "79396"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-983200a3113b9d3b",
+      "qwen": "completely_round",
+      "source_asset_id": "134760"
+    },
+    {
+      "external_cnn": "in_between",
+      "external_label": "in_between",
+      "id": "h-56429e24eb109860",
+      "qwen": "completely_round",
+      "source_asset_id": "5461"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-7c21ae920fdbb9ad",
+      "qwen": "completely_round",
+      "source_asset_id": "250775"
+    },
+    {
+      "external_cnn": "edgeon",
+      "external_label": "edgeon",
+      "id": "h-ab4b9d8775f685b0",
+      "qwen": "edgeon",
+      "source_asset_id": "91358"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-58bd51aedddf3c5b",
+      "qwen": "completely_round",
+      "source_asset_id": "14527"
+    },
+    {
+      "external_cnn": "spiral",
+      "external_label": "spiral",
+      "id": "h-8f9f3fcdec0cbacd",
+      "qwen": "spiral",
+      "source_asset_id": "219009"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-2f28aad5adc2bbd1",
+      "qwen": "completely_round",
+      "source_asset_id": "232684"
+    },
+    {
+      "external_cnn": "spiral",
+      "external_label": "spiral",
+      "id": "h-05c7dd094e2fca6f",
+      "qwen": "spiral",
+      "source_asset_id": "175983"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-049089c0703f707c",
+      "qwen": "completely_round",
+      "source_asset_id": "64767"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-6ed9b13c377e360d",
+      "qwen": "completely_round",
+      "source_asset_id": "165543"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-3a44d89c6438e264",
+      "qwen": "completely_round",
+      "source_asset_id": "197490"
+    },
+    {
+      "external_cnn": "spiral",
+      "external_label": "spiral",
+      "id": "h-3f5e21234dda4b2a",
+      "qwen": "spiral",
+      "source_asset_id": "120046"
+    },
+    {
+      "external_cnn": "completely_round",
+      "external_label": "completely_round",
+      "id": "h-8003023c788962f9",
+      "qwen": "completely_round",
+      "source_asset_id": "196494"
+    },
+    {
+      "external_cnn": "in_between",
+      "external_label": "in_between",
+      "id": "h-36425ba912f2079b",
+      "qwen": "in_between",
+      "source_asset_id": "194826"
+    }
+  ],
+  "checkpoint": "cpt_d14dc0c9-652a-4915-a336-71d53484c59e",
+  "cnn_correct": 25,
+  "csv": "https://zenodo.org/api/records/23693139/files/galaxy_classification_unseen.csv/content",
+  "csv_md5": "bbe608629cdab6aab009ddf9460dc5c5",
+  "decoder": "Argmax of P(A), P(B), P(C), P(D), P(E)+P(F), breaking exact ties by this order. No ground-truth class or original G/H label filters.",
+  "design": "Exploratory overlap of an existing 320-galaxy evaluation with the published five-class test population; labels and comparator are the authors' released values. The 320 predictions used the eight-class AstroSight image/prompt configuration.",
+  "full_test_labeled": 15173,
+  "matches": 26,
+  "matches_overlapping_qwen_training": 0,
+  "predictions_sha256": "0db2ab15d66681889ae1810d5eee0e7e1dba9e8cb81f5f48c4a6c81b439642ef",
+  "qwen_correct": 24,
+  "remaining_by_asset_id": 14648,
+  "source": "https://doi.org/10.5281/zenodo.23693139",
+  "support": {
+    "cigar": 2,
+    "completely_round": 10,
+    "edgeon": 1,
+    "in_between": 5,
+    "spiral": 8
+  },
+  "training_id_overlap": 525
+}

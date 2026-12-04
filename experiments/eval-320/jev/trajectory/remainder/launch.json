@@ -1,0 +1,16 @@
+{
+  "idempotency_key": "galaxy320-jev-remainder-b23c67fcebf0eb6c77715467d14e23d9c2c4d7e7402b7c9bc93cdd4c8f3735fc",
+  "request": {
+    "base_model_slug": "typesafe/jev-1.14",
+    "bench_id": "bm_cab250d0d54c496b996bf06e564b73b0",
+    "display_name": "Jev baseline frozen galaxies remainder b23c67f",
+    "options": {
+      "image_max_pixels": 78400,
+      "trajectory_timeout_seconds": 900,
+      "val_max_concurrent_trajectories": 6,
+      "val_trajectories_per_task": 1
+    },
+    "task_split": "test"
+  },
+  "run_id": "evr_795468a195754f04b355e843524e1c76"
+}

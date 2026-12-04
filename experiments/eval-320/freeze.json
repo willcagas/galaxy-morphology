@@ -1,0 +1,79 @@
+{
+  "decoded_rgb_pixel_hash_overlap": 0,
+  "fresh_eligible_before_draw": 10832,
+  "input_size_px": [
+    224,
+    224
+  ],
+  "jpeg_hash_overlap": 0,
+  "method": "Frozen before model calls; selection uses only official IDs. Model inputs contain no labels or source IDs. Exact authored JPEGs; sealed local labels.",
+  "model_predictions_read": 0,
+  "previous_model_bundles_verified_fully_covered_by_exclusions": {
+    "larger-qwen/state/bundle/tasks.json": {
+      "rows": 64,
+      "sha256": "140c00988453b8db6c8766394111394d53b6f8fc4bf821881f9580969f9fa01e"
+    },
+    "official-check/run-state/upload-files/tasks.json": {
+      "rows": 256,
+      "sha256": "2bdf134b1319a9a9fa9c6282005cb2b527c6ae404b3c5b5dc7e5d25f2dea635d"
+    },
+    "runner/state/confirm/frozen/tasks.json": {
+      "rows": 32,
+      "sha256": "4630e49ab782b27492093d84df90571c86ee0062ccbba05d347d0ead130ed8b5"
+    },
+    "runner/state/expand/frozen/tasks.json": {
+      "rows": 24,
+      "sha256": "fbc0002720f3edfff1d07e81201381b1070ee688dcf5e526e146f5175df9c9de"
+    },
+    "runner/state/probe/frozen/tasks.json": {
+      "rows": 8,
+      "sha256": "658d5317f1ba8e21f9306f24ce52424ef1ebf58022d35aafcfc122abf8c29fc8"
+    },
+    "training/astrosight-full/frozen/bundle/tasks.json": {
+      "rows": 44608,
+      "sha256": "dbec89447309ca723178050da0b0f6893c26911971542ff1e78af7cb84c660a4"
+    },
+    "training/astrosight-full/transport-tar-v1/tasks.json": {
+      "rows": 44608,
+      "sha256": "dbec89447309ca723178050da0b0f6893c26911971542ff1e78af7cb84c660a4"
+    },
+    "training/scale8k/frozen/bundle/tasks.json": {
+      "rows": 8256,
+      "sha256": "50e63cb1a924d77f9c85ae0786770a830eab7c6e62c75d79c4f6fa8d10351a86"
+    },
+    "training/state/fresh2048/bundle/tasks.json": {
+      "rows": 2112,
+      "sha256": "07325836afc1b432f1b00c5cdb9accbfbd0e1ffe13ac890bbcb63990aa29106a"
+    },
+    "training/state/learn/bundle/tasks.json": {
+      "rows": 1088,
+      "sha256": "7ef3d74ffa353810310b743be7f9e54ffcd6027659f35287ac9b208d69f8beb4"
+    },
+    "training/state/paired/bundle/tasks.json": {
+      "rows": 192,
+      "sha256": "4c2a1d65fbfbfdbb60c357ff7861bf5e5bb75d405e442c941351a1d156e84b03"
+    },
+    "training/state/repair_after/bundle/tasks.json": {
+      "rows": 6,
+      "sha256": "2a2e07d1a5035151194dbaf974f639933700a51ea0de3475da4ffda045c5cd8d"
+    }
+  },
+  "previous_public_manifest_sha256": "b3dea8cf66db014ebe27e86688bc2c2aa51dc626631a417b8a54f18c3dddd824",
+  "previously_monitored_official_test_count": 256,
+  "public_manifest_sha256": "d1e89eb03f764664431675779995a8784ba8c47f12ee79d71f9608cb3b57818a",
+  "published_dataset_commit": "63c32b9ec566fc784ec389cd436ee593b86854ac",
+  "published_id_commit": "a358413fccca3e6f4ce0ce2086a98a8a327598b2",
+  "rank_seed": "astrosight-independent-after-8000-20261203-v1",
+  "screen_count": 320,
+  "sealed_key_sha256": "d5338450804f9ae50274adbe01ed168c998cbb2df8dd713ffa193b8c04f24ee7",
+  "selection": "First 320 by SHA256 of seed + ':rank:' + official asset ID, from unseen test IDs; class ignored",
+  "source_files_sha256": {
+    "test.jsonl": "a017dbe7cac2a009a55a814ae817da5283442c7b11de339a895df11a44932aa0",
+    "test.parquet": "b6af2f1fe6310765515f0b4140c445757d66567d71752f792079f7cee37e9faf"
+  },
+  "source_id_overlap": 0,
+  "source_test_count": 11088,
+  "training_source_assets_excluded": 44352,
+  "training_source_map_sha256": "b33c906339145b5d5bf551ccf44e814ef4d9c453990c8a1a4b66ece33838e7c7",
+  "within_sample_pixel_duplicates": 0
+}

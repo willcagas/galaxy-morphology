@@ -1,0 +1,21 @@
+{
+  "release": "63c32b9ec566fc784ec389cd436ee593b86854ac",
+  "authors_training_rows": 44352,
+  "eligible_training_images": 44032,
+  "counts_by_class": {
+    "A": 6360,
+    "B": 6360,
+    "C": 5891,
+    "D": 6360,
+    "E": 6360,
+    "F": 6360,
+    "G": 4700,
+    "H": 1641
+  },
+  "reserved_development_images": 320,
+  "excluded_official_test_images": 11088,
+  "excluded_training_rows": {
+    "reserved_asset": 320
+  },
+  "manifest_sha256": "241bdf091ce8a44e78f3d2e2681708225dad1421e00e3d738b314c31a732aa91"
+}

@@ -1,0 +1,19 @@
+{
+  "route": "Google Gemini Developer API",
+  "model": "gemini-4-carbon",
+  "manifest": "d1e89eb03f764664431675779995a8784ba8c47f12ee79d71f9608cb3b57818a",
+  "prompt_and_parser": "40fe707c330645bd41098fffd101777abbf61ff2e2ce53b302b4afdb1627f432",
+  "protocol": "175a2380f48b352734a8434bfb90d85bd699bdc664396aebbec327c38e9da317",
+  "runner": "cf5a56f31de9c9892c31209118848d4d6d56901fd82d50a83148c00d1987a567",
+  "max_output": 8192,
+  "cap_microdollars": 5000000,
+  "prior_amendment_sha256": "82464219dcb4c5277688439b4492d0381e5088cf940a5c96f51730d5d6ca48f7",
+  "prior_runner_sha256": "2d71a2bc9afcdbb482442e9856ea8ad7fd03b1f9f8c78969ec3b4ad4020ca084",
+  "completed_receipt_manifest_sha256": "87276b63e05b852ae51f086b122affb1e1b2891c71d97833ca8ce08a6f3875b2",
+  "single_additional_attempt_for": "h-c007f7bd5dbb2539",
+  "prior_receipt_sha256": "3fd4ff8095f636eff5c811b99724e78f421edd855a9ddc6ae8e6d71bdfd74f74",
+  "approval_sha256": "5d6633e8f5915186d3c0129207d677b47892c3da2dcabe665c759889339037de",
+  "recovery_code_sha256": "f2b7c617f97ea527c374dc231f83501539a60396646997b43d4a5a6df55fb2c1",
+  "total_unmetered_reserve_microdollars": 360448,
+  "transport_read_timeout_seconds": 1800
+}

@@ -1,0 +1,143 @@
+{
+  "release_commit": "51d7deebc9c15ec01b14c3b9e268b2a8b8b68081",
+  "method": "Descriptive. Each prediction with an explicit image identifier was joined to its published image ID. All seven releases contain a different test split from the authors\u2019 VLM test, so the comparison uses the intersection of independently held-out released IDs. No inferred row-order joins. For ZooBot only, its public test_zoobot.py specifically identifies id_str as the 0-based index into test_catalog.csv (joined to file_loc).",
+  "zoobot_scoring_code": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/Astronomy-Specific/ZooBot_experiment/test_zoobot.py",
+  "official_vlm_test": 11088,
+  "classical_and_zoobot_test": 11090,
+  "intersection_of_full_test_sets": 2169,
+  "matching_labels_in_full_intersection": 2169,
+  "qwen_confirmation_test": 320,
+  "qwen_correct_on_320": 216,
+  "jointly_held_out_with_blind_qwen_predictions": 60,
+  "qwen_correct_on_jointly_held_out": 39,
+  "shared_ids_sha256": "c838210e887e01f1579fcdbbbd57e099521c9f76c5d4971a7b7676cc98dc7212",
+  "answer_key_sha256": "d5338450804f9ae50274adbe01ed168c998cbb2df8dd713ffa193b8c04f24ee7",
+  "qwen_predictions_sha256": "0db2ab15d66681889ae1810d5eee0e7e1dba9e8cb81f5f48c4a6c81b439642ef",
+  "sources": {
+    "test_catalog.csv": {
+      "git_blob_sha1": "970f01c66f64d815f413b468c25848f3bd234a11",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/Astronomy-Specific/ZooBot_experiment/data/test_catalog.csv"
+    },
+    "maxvit_rmlp_small_predictions.csv": {
+      "git_blob_sha1": "fc322799da41617a500a9c4c7f26b3f5e4972ac1",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/Astronomy-Specific/ZooBot_experiment/finetuned/maxvit_rmlp_small_predictions.csv"
+    },
+    "maxvit_base_predictions.csv": {
+      "git_blob_sha1": "c954d8737b9a56864b617ff537103e3a5fe56961",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/Astronomy-Specific/ZooBot_experiment/finetuned/maxvit_base_predictions.csv"
+    },
+    "convnext_nano_predictions.csv": {
+      "git_blob_sha1": "f93462bbb320f017a7749a7a528e1ec4bafd63bf",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/Astronomy-Specific/ZooBot_experiment/finetuned/convnext_nano_predictions.csv"
+    },
+    "densenet121_predictions.csv": {
+      "git_blob_sha1": "3260faeb66d4e27fef1b14846d186c55f849b8fc",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/CNNS/resnet50_densnet121/densenet121_result/densenet121_predictions.csv"
+    },
+    "resnet50_predictions.csv": {
+      "git_blob_sha1": "f7592a26ad5cca72b7619e23c5797e9c58a20473",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/CNNS/resnet50_densnet121/resnet50_results/resnet50_predictions.csv"
+    },
+    "cvt_galaxy_8_classes_predictions.csv": {
+      "git_blob_sha1": "63fbcb1f69a067b1b8a9afacb303ddc507770360",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/Vision_Transformers/CvT-13/result/cvt_galaxy_8_classes_predictions.csv"
+    },
+    "linformer_galaxy_28_128_12_predictions.csv": {
+      "git_blob_sha1": "e7bce065a84bbda5418e861db1e0f8b24acbb654",
+      "url": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/Vision_Transformers/Linformer/result/linformer_galaxy_28_128_12_predictions.csv"
+    }
+  },
+  "models": {
+    "ZooBot MaxViT Small": {
+      "source": "maxvit_rmlp_small_predictions.csv",
+      "own_test_correct": 8860,
+      "own_test_size": 11090,
+      "own_test_accuracy_percent": 79.89,
+      "matched_correct": 52,
+      "matched_total": 60,
+      "qwen_advantage_correct": -13,
+      "paired_qwen_only": 2,
+      "paired_specialist_only": 15,
+      "paired_both_correct": 37,
+      "paired_both_wrong": 6
+    },
+    "ZooBot MaxViT Base": {
+      "source": "maxvit_base_predictions.csv",
+      "own_test_correct": 8808,
+      "own_test_size": 11090,
+      "own_test_accuracy_percent": 79.42,
+      "matched_correct": 47,
+      "matched_total": 60,
+      "qwen_advantage_correct": -8,
+      "paired_qwen_only": 7,
+      "paired_specialist_only": 15,
+      "paired_both_correct": 32,
+      "paired_both_wrong": 6
+    },
+    "ZooBot ConvNeXt Nano": {
+      "source": "convnext_nano_predictions.csv",
+      "own_test_correct": 8793,
+      "own_test_size": 11090,
+      "own_test_accuracy_percent": 79.29,
+      "matched_correct": 52,
+      "matched_total": 60,
+      "qwen_advantage_correct": -13,
+      "paired_qwen_only": 3,
+      "paired_specialist_only": 16,
+      "paired_both_correct": 36,
+      "paired_both_wrong": 5
+    },
+    "DenseNet-121": {
+      "source": "densenet121_predictions.csv",
+      "own_test_correct": 8854,
+      "own_test_size": 11090,
+      "own_test_accuracy_percent": 79.84,
+      "matched_correct": 45,
+      "matched_total": 60,
+      "qwen_advantage_correct": -6,
+      "paired_qwen_only": 7,
+      "paired_specialist_only": 13,
+      "paired_both_correct": 32,
+      "paired_both_wrong": 8
+    },
+    "ResNet-50": {
+      "source": "resnet50_predictions.csv",
+      "own_test_correct": 8613,
+      "own_test_size": 11090,
+      "own_test_accuracy_percent": 77.66,
+      "matched_correct": 48,
+      "matched_total": 60,
+      "qwen_advantage_correct": -9,
+      "paired_qwen_only": 5,
+      "paired_specialist_only": 14,
+      "paired_both_correct": 34,
+      "paired_both_wrong": 7
+    },
+    "CvT-13": {
+      "source": "cvt_galaxy_8_classes_predictions.csv",
+      "own_test_correct": 8753,
+      "own_test_size": 11090,
+      "own_test_accuracy_percent": 78.93,
+      "matched_correct": 43,
+      "matched_total": 60,
+      "qwen_advantage_correct": -4,
+      "paired_qwen_only": 5,
+      "paired_specialist_only": 9,
+      "paired_both_correct": 34,
+      "paired_both_wrong": 12
+    },
+    "Linformer": {
+      "source": "linformer_galaxy_28_128_12_predictions.csv",
+      "own_test_correct": 8179,
+      "own_test_size": 11090,
+      "own_test_accuracy_percent": 73.75,
+      "matched_correct": 40,
+      "matched_total": 60,
+      "qwen_advantage_correct": -1,
+      "paired_qwen_only": 7,
+      "paired_specialist_only": 8,
+      "paired_both_correct": 32,
+      "paired_both_wrong": 13
+    }
+  }
+}

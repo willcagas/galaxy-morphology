@@ -1,0 +1,39 @@
+{
+  "bundle_digest": "d6cf3a40ed334def010e2c2cb2779e26434568be9642dbfe70ce40a7f3c384f1",
+  "bundle_files": 8260,
+  "counts_per_class": {
+    "test": {
+      "A": 32,
+      "B": 32,
+      "C": 32,
+      "D": 32,
+      "E": 32,
+      "F": 32,
+      "G": 32,
+      "H": 32
+    },
+    "train": {
+      "A": 1000,
+      "B": 1000,
+      "C": 1000,
+      "D": 1000,
+      "E": 1000,
+      "F": 1000,
+      "G": 1000,
+      "H": 1000
+    }
+  },
+  "official_test_exclusion": "Both source manifests previously checked against all official test IDs and pixels.",
+  "official_test_images_in_bundle": 0,
+  "runtime_sha256": {
+    "Dockerfile": "19ac7e7a186443b453feb51a25d732796263906916bde39e7ce2839b580dbf8d",
+    "decision_harness.py": "f78a0f9054b61d06f8dbe579855db818c6f8e5200ec782c37125c32542161342",
+    "harness.py": "40fe707c330645bd41098fffd101777abbf61ff2e2ce53b302b4afdb1627f432"
+  },
+  "source_train_manifest": "a738ec897d9db8959af5917b9cdc453419f4805e2ef1607e0c7dd9fe66dea883",
+  "source_validation_manifest": "c1fcb6cc2be9f129c0ac39c2d63728cf879ecfadaaab6dd3a589e83403696cdd",
+  "split_sha256": "ca325196e7ccd42d8738768486a6bd14f289b15c92a07ce3c56a36c1e63ef0b7",
+  "unique_asset_ids": 8256,
+  "unique_jpegs": 8256,
+  "unique_rgb_images": 8256
+}

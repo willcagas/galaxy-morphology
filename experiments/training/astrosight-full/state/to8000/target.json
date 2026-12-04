@@ -1,0 +1,10 @@
+{
+  "target_distinct_training_photos_across_runs": 8000,
+  "baseline_run_id": "trn_cb3b8de9c94b4aea8de89e8baccfa45d",
+  "baseline_distinct_photos": 3072,
+  "current_extension_id": "trn_90f51ed4f4fd49eaab683e48bf42e653",
+  "continue_after_current_extension": true,
+  "validation_accuracy_required_to_continue": null,
+  "estimated_incremental_usd_from_baseline": [10, 12],
+  "coverage_method": "Count the union of frozen training photo IDs in committed optimizer batches across the baseline and both continuations."
+}

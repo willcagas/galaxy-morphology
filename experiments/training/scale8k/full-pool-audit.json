@@ -1,0 +1,24 @@
+{
+  "published_train_count": 44352,
+  "official_test_assets": 11088,
+  "official_test_unique_rgb": 11088,
+  "dev_asset_and_rgb_counts": [
+    320,
+    320
+  ],
+  "eligible_unique_training_assets_and_rgb": 44032,
+  "eligible_counts_by_class": {
+    "A": 6360,
+    "B": 6360,
+    "C": 5891,
+    "D": 6360,
+    "E": 6360,
+    "F": 6360,
+    "G": 4700,
+    "H": 1641
+  },
+  "rows_excluded": {
+    "development_id": 320
+  },
+  "training_rows_and_pixels_audited": true
+}

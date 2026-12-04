@@ -1,0 +1,21 @@
+{
+  "n": 320,
+  "qwen": 216,
+  "carbon": 170,
+  "paired": {
+    "qwen_correct": 216,
+    "opponent_correct": 170,
+    "only_qwen": 74,
+    "only_opponent": 28,
+    "both_correct": 142,
+    "both_wrong": 76,
+    "qwen_minus_opponent_pp": 14.374999999999998,
+    "exact_two_sided_p": 5.907834472853354e-06,
+    "paired_bootstrap_95_pp": [
+      8.4375,
+      20.3125
+    ]
+  },
+  "blind_retry_count": 2,
+  "unmetered_original_request_upper_bound_usd": 0.360448
+}

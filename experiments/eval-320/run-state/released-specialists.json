@@ -1,0 +1,44 @@
+{
+  "GPT-5 (paper release)": {
+    "matched_correct": 160,
+    "matched_n": 319,
+    "release_correct": 5510,
+    "release_n": 11082
+  },
+  "InternVL2.5_38B_lora": {
+    "matched_correct": 268,
+    "matched_n": 320,
+    "release_correct": 9196,
+    "release_n": 11088
+  },
+  "InternVL2.5_8B_full": {
+    "matched_correct": 264,
+    "matched_n": 320,
+    "release_correct": 8831,
+    "release_n": 11088
+  },
+  "InternVL2.5_8B_lora": {
+    "matched_correct": 268,
+    "matched_n": 320,
+    "release_correct": 8970,
+    "release_n": 11088
+  },
+  "InternVL3_8B_full": {
+    "matched_correct": 254,
+    "matched_n": 320,
+    "release_correct": 8987,
+    "release_n": 11088
+  },
+  "InternVL3_8B_lora": {
+    "matched_correct": 254,
+    "matched_n": 320,
+    "release_correct": 8867,
+    "release_n": 11088
+  },
+  "Ovis_34B_lora": {
+    "matched_correct": 265,
+    "matched_n": 320,
+    "release_correct": 9093,
+    "release_n": 11088
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "checkpoint": "cpt_d14dc0c9-652a-4915-a336-71d53484c59e",
+  "class_counts": {
+    "A": 53,
+    "B": 40,
+    "C": 57,
+    "D": 37,
+    "E": 47,
+    "F": 43,
+    "G": 35,
+    "H": 8
+  },
+  "comparisons": {
+    "astra": {
+      "both_correct": 106,
+      "both_wrong": 76,
+      "confirmatory_eligible": true,
+      "confirmed_superiority": true,
+      "exact_two_sided_p": 1.091317469397508e-12,
+      "only_opponent": 28,
+      "only_qwen": 110,
+      "opponent_correct": 134,
+      "paired_bootstrap_95_pp": [
+        19.0625,
+        32.1875
+      ],
+      "qwen_correct": 216,
+      "qwen_minus_opponent_pp": 25.624999999999996
+    },
+    "opus": {
+      "both_correct": 128,
+      "both_wrong": 79,
+      "confirmatory_eligible": true,
+      "confirmed_superiority": true,
+      "exact_two_sided_p": 2.0619745952810333e-09,
+      "only_opponent": 25,
+      "only_qwen": 88,
+      "opponent_correct": 153,
+      "paired_bootstrap_95_pp": [
+        13.4375,
+        25.937500000000004
+      ],
+      "qwen_correct": 216,
+      "qwen_minus_opponent_pp": 19.6875
+    }
+  },
+  "coverage": {
+    "astra": true,
+    "candidate": true,
+    "opus": true
+  },
+  "descriptive_specialists": {
+    "38B": {
+      "accuracy": 0.8375,
+      "correct": 268,
+      "n": 320
+    },
+    "8B": {
+      "accuracy": 0.8375,
+      "correct": 268,
+      "n": 320
+    }
+  },
+  "n": 320,
+  "systems": {
+    "astra": {
+      "accuracy": 0.41875,
+      "correct": 134,
+      "correct_by_class": {
+        "A": 31,
+        "B": 28,
+        "C": 10,
+        "D": 33,
+        "E": 11,
+        "F": 9,
+        "G": 7,
+        "H": 5
+      },
+      "invalid_answers": 0
+    },
+    "candidate": {
+      "accuracy": 0.675,
+      "correct": 216,
+      "correct_by_class": {
+        "A": 46,
+        "B": 19,
+        "C": 44,
+        "D": 30,
+        "E": 30,
+        "F": 28,
+        "G": 13,
+        "H": 6
+      },
+      "invalid_answers": 0
+    },
+    "opus": {
+      "accuracy": 0.478125,
+      "correct": 153,
+      "correct_by_class": {
+        "A": 45,
+        "B": 23,
+        "C": 19,
+        "D": 25,
+        "E": 8,
+        "F": 23,
+        "G": 4,
+        "H": 6
+      },
+      "invalid_answers": 0
+    }
+  }
+}

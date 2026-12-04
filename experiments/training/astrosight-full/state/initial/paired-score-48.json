@@ -1,0 +1,81 @@
+{
+  "comparisons_on_available": {
+    "astra": {
+      "broken": 38,
+      "candidate_correct_on_common": 116,
+      "common_delta_pp": -1.1952191235059761,
+      "common_n": 251,
+      "conditional_exact_p": 0.8151212352249975,
+      "fixed": 35,
+      "full_256_delta_bounds_pp": [
+        -1.953125,
+        0.0
+      ],
+      "reference_correct_on_common": 119
+    },
+    "base": {
+      "broken": 20,
+      "candidate_correct_on_common": 116,
+      "common_delta_pp": 16.733067729083665,
+      "common_n": 251,
+      "conditional_exact_p": 3.7146415938284177e-06,
+      "fixed": 62,
+      "full_256_delta_bounds_pp": [
+        16.015625,
+        17.96875
+      ],
+      "reference_correct_on_common": 74
+    },
+    "candidate": {
+      "broken": 29,
+      "candidate_correct_on_common": 116,
+      "common_delta_pp": 6.772908366533865,
+      "common_n": 251,
+      "conditional_exact_p": 0.06394991646706695,
+      "fixed": 46,
+      "full_256_delta_bounds_pp": [
+        5.859375,
+        7.8125
+      ],
+      "reference_correct_on_common": 99
+    },
+    "opus": {
+      "broken": 56,
+      "candidate_correct_on_common": 116,
+      "common_delta_pp": -11.155378486055778,
+      "common_n": 251,
+      "conditional_exact_p": 0.0029853231844472294,
+      "fixed": 28,
+      "full_256_delta_bounds_pp": [
+        -11.71875,
+        -9.765625
+      ],
+      "reference_correct_on_common": 144
+    },
+    "same_run_step_0": {
+      "broken": 20,
+      "candidate_correct_on_common": 111,
+      "common_delta_pp": 15.833333333333334,
+      "common_n": 240,
+      "conditional_exact_p": 1.951909074364107e-05,
+      "fixed": 58,
+      "full_256_delta_bounds_pp": [
+        11.328125,
+        18.359375
+      ],
+      "reference_correct_on_common": 73
+    }
+  },
+  "metrics": {
+    "complete": false,
+    "correct": 116,
+    "expected": 256,
+    "half_brier": 0.330852446657132,
+    "n": 251,
+    "termination_counts": {
+      "ENV_DONE": 251,
+      "TIMEOUT": 5
+    }
+  },
+  "step": 48
+}

@@ -1,0 +1,30 @@
+{
+  "decoded_rgb_pixel_hash_overlap": 0,
+  "development_images_checked": 4416,
+  "development_manifests_checked": {
+    "screen": "78c87a32a207a08840021cb368af9dd4fcbd88f85e477d73bac6d10e7062a2b1",
+    "train": "c04b58b678be35c584fe908ceff7a17c3247b2fa8d8e9acf428c267a842f6538",
+    "validation": "c1fcb6cc2be9f129c0ac39c2d63728cf879ecfadaaab6dd3a589e83403696cdd"
+  },
+  "input_size_px": [
+    224,
+    224
+  ],
+  "jpeg_hash_overlap": 0,
+  "method": "Selection frozen before labels were attached. Public model inputs omit labels and source IDs. Label key is a separate local file.",
+  "model_predictions_read": 0,
+  "public_manifest_sha256": "b3dea8cf66db014ebe27e86688bc2c2aa51dc626631a417b8a54f18c3dddd824",
+  "published_dataset_commit": "63c32b9ec566fc784ec389cd436ee593b86854ac",
+  "published_id_commit": "a358413fccca3e6f4ce0ce2086a98a8a327598b2",
+  "rank_seed": "astrosight-official-confirmation-20261202-v1",
+  "screen_count": 256,
+  "sealed_key_sha256": "a227b3f4163b8d1136cacefce014649c65c4c654d3bf8f1f2d334856bd863e65",
+  "selection": "First 256 by SHA256 of seed + ':rank:' + release ID, ignoring class",
+  "source_files_sha256": {
+    "test.jsonl": "a017dbe7cac2a009a55a814ae817da5283442c7b11de339a895df11a44932aa0",
+    "test.parquet": "b6af2f1fe6310765515f0b4140c445757d66567d71752f792079f7cee37e9faf"
+  },
+  "source_id_overlap": 0,
+  "source_test_count": 11088,
+  "within_sample_pixel_duplicates": 0
+}

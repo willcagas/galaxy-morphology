@@ -1,0 +1,120 @@
+{
+  "source_sha256": {
+    "validation-0.json": "475761eaefac5a6d1fd3dcbd346b7061cd4d3c8bf6dc4c7b1afeabbb040899da",
+    "validation-16.json": "516a6c7dd51465c0609f6c118e8f0b31b51f8e0bd088f092318e8a8d86ccc22f",
+    "validation-32.json": "e814abd219e388b8fbd3db3788da43e7629994ad25fbbfb8073c575fcbbb6bd8",
+    "extension/validation-32.json": "abf091835e56d9c03208e7aa20c8b8e81c76e0b8ad2b7911f127add1cac10f02",
+    "extension/resume/validation-15.json": "dcaccb80d53c910e88cdca3d4d82ccfee4a489ef474285cfe8718107e8347c23"
+  },
+  "complete_64_photo_checkpoints": {
+    "0": {
+      "correct": 27,
+      "half_brier": 0.39896721018160886
+    },
+    "16": {
+      "correct": 28,
+      "half_brier": 0.3663693460048665
+    },
+    "32": {
+      "correct": 33,
+      "half_brier": 0.31909079041637656
+    },
+    "64": {
+      "correct": 29,
+      "half_brier": 0.3150741607285648
+    },
+    "96": {
+      "correct": 32,
+      "half_brier": 0.30477495467718796
+    }
+  },
+  "pairwise": {
+    "0_to_32": {
+      "fixed": 10,
+      "broken": 4,
+      "paired_exact_p": 0.1795654296875,
+      "difference_half_brier": -0.07987641976523234,
+      "paired_95_change_half_brier": [
+        -0.11071055290744337,
+        -0.048581126417509064
+      ],
+      "paired_95_change_accuracy": [
+        0.0,
+        0.1875
+      ]
+    },
+    "32_to_64": {
+      "fixed": 6,
+      "broken": 10,
+      "paired_exact_p": 0.454498291015625,
+      "difference_half_brier": -0.0040166296878117146,
+      "paired_95_change_half_brier": [
+        -0.025665652435205872,
+        0.01900942683169763
+      ],
+      "paired_95_change_accuracy": [
+        -0.171875,
+        0.046875
+      ]
+    },
+    "32_to_96": {
+      "fixed": 11,
+      "broken": 12,
+      "paired_exact_p": 1.0,
+      "difference_half_brier": -0.014315835739188577,
+      "paired_95_change_half_brier": [
+        -0.04350801934343238,
+        0.015612137735762564
+      ],
+      "paired_95_change_accuracy": [
+        -0.125,
+        0.09375
+      ]
+    },
+    "64_to_96": {
+      "fixed": 7,
+      "broken": 4,
+      "paired_exact_p": 0.548828125,
+      "difference_half_brier": -0.010299206051376863,
+      "paired_95_change_half_brier": [
+        -0.029329615108102416,
+        0.00936217443999793
+      ],
+      "paired_95_change_accuracy": [
+        -0.03125,
+        0.125
+      ]
+    },
+    "0_to_96": {
+      "fixed": 16,
+      "broken": 11,
+      "paired_exact_p": 0.44206833839416504,
+      "difference_half_brier": -0.09419225550442092,
+      "paired_95_change_half_brier": [
+        -0.14305642806774763,
+        -0.043238839580303313
+      ],
+      "paired_95_change_accuracy": [
+        -0.03125,
+        0.1875
+      ]
+    }
+  },
+  "methods": "Paired bootstrap, 100000 draws with replacement within each true class, fixed seed 20261202; primary improvements are exploratory after observation. Brier scaled to 0.5 times sum over eight classes. Accuracy p from two-sided exact McNemar.",
+  "restart_step0_read_only_check": {
+    "source": "/api/v1/train/{training_run_id}/steps/0/groups?mode=eval",
+    "cumulative32": {
+      "run": "trn_5cdb51a662bb45e9b1f57c83f6411cee",
+      "right": 33,
+      "wrong": 30,
+      "TIMEOUT_reward_null": 1,
+      "63_completed_distributions_exactly_equal_preceding_validation": true
+    },
+    "cumulative81": {
+      "run": "trn_02bd7eb127134ecd9c183e475959c67f",
+      "right": 28,
+      "wrong": 35,
+      "ERROR_reward_zero": 1
+    }
+  }
+}

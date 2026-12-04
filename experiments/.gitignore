@@ -1,0 +1,101 @@
+# Paths here are relative to experiments/.
+
+# Downloaded dataset
+data/cache/
+data/images/
+
+# Raw per-request captures from the eval and training runs, thousands of
+# small files. The scored summaries next to them are kept, and
+# eval-320/predictions-320.json has every answer.
+traj_*
+**/run-state/astra/
+**/run-state/opus/
+**/run-state/candidate/
+**/run-state/base/
+**/run-state/decision/
+**/run-state/generative/
+**/base-qwen-comparison/base/
+**/base-qwen-comparison/decision/
+**/gemini-carbon/replies/
+**/gemini-carbon/logs/
+billing-rejections/
+runner/state/
+larger-qwen/state/
+training/state/
+training/astrosight-full/state/verification-pages/
+training/astrosight-full/state/remote.json
+
+# Run bookkeeping that the launchers and monitors write: progress, health,
+# spend snapshots, upload receipts and blind-run mappings. Scores, protocols,
+# launch configs and eval-320/cost-audit/ are kept.
+monitor*.json
+health-*.json
+health-*.jsonl
+*-snapshot.json
+spend-and-progress.json
+time-projection.json
+timeout-health.json
+timeout-traces.json
+observed-timings.json
+selection-health.json
+queue.json
+unpacked-preflight.json
+consumed-live.json
+upload.json
+progress.json
+*-progress.json
+pace.json
+status.json
+eval-budget.json
+coverage.json
+billing*.json
+primary-spend.json
+starting-credit.json
+posted-cost-changes.jsonl
+cost-progress.jsonl
+batch-cache.json
+mapping.json
+
+# Large frozen inputs. The prepare scripts rebuild them from the pinned dataset.
+training/**/tasks.json
+training/astrosight-full/frozen/train-source-map.jsonl
+training/native-full/manifest.jsonl
+official-check/sealed/
+
+# Early analyses, superseded by eval-320 (kept locally)
+base-qwen/
+/assess_training.py
+/training-review.json
+/calibrate_base.py
+/base-calibration.json
+/compare.py
+/results.json
+/published-gpt5-audit.json
+
+# Training past 8,000 images (stopped at 13,344): only the launch config
+# and the scores showing no later checkpoint beat step 250
+astrosight-next/**
+!astrosight-next/**/
+!astrosight-next/training/README.txt
+!astrosight-next/training/prepare.py
+!astrosight-next/training/to20000/start.py
+!astrosight-next/training/to20000/train-launch.json
+!astrosight-next/checkpoint-selection-256/protocol.json
+!astrosight-next/checkpoint-selection-256/scores.json
+!astrosight-next/checkpoint-selection-256/selection.py
+!astrosight-next/checkpoint-selection-256/collect.py
+!astrosight-next/checkpoint-selection-256/global-*/results.json
+!astrosight-next/eval-20000/step-125/scores.json
+!astrosight-next/eval-20000/step-125/candidate/results.json
+
+# Side experiments, kept locally. Only the files that the 320-galaxy
+# scoring scripts read stay in the repo.
+larger-qwen/
+/image_baseline.json
+/tree-matched-32plus0.json
+vision-probe/**
+!vision-probe/**/
+!vision-probe/spatial8000/confirmation-predictions.json
+!vision-probe/spatial8000/confirmation-prediction-receipt.json
+!vision-probe/spatial8000/confirmation-scores.json
+!vision-probe/spatial8000/valle671/scores.json

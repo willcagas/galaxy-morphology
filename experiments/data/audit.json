@@ -1,0 +1,39 @@
+{
+  "source_dataset_revision": "63c32b9ec566fc784ec389cd436ee593b86854ac",
+  "source_ids_revision": "a358413fccca3e6f4ce0ce2086a98a8a327598b2",
+  "source_files_sha256": {
+    "train.parquet": "84f0b41493a26bb3ac2889f6081581ec14295055f6d47a173fc4893a6c0f977d",
+    "test.parquet": "b6af2f1fe6310765515f0b4140c445757d66567d71752f792079f7cee37e9faf",
+    "train.jsonl": "499c7bcec55f5ca768504e7bf10a771f7861a1e01af4268d55e68581dc7bdb4c",
+    "test.jsonl": "a017dbe7cac2a009a55a814ae817da5283442c7b11de339a895df11a44932aa0"
+  },
+  "seed": "astrosight-frontier-screen-20261202-v1",
+  "inspected_split_counts": {
+    "train": 44352,
+    "test": 11088
+  },
+  "train_test_asset_id_overlap": 0,
+  "train_test_image_hash_overlap": 0,
+  "selection": "8 smallest seeded SHA256 per class after excluding test IDs and image hashes; each 8-row block contains one per class",
+  "source_train_class_counts": {
+    "A": 6400,
+    "B": 6400,
+    "C": 5931,
+    "D": 6400,
+    "E": 6400,
+    "F": 6400,
+    "G": 4740,
+    "H": 1681
+  },
+  "selected_class_counts": {
+    "cigar-shaped elliptical": 8,
+    "barred spiral": 8,
+    "in-between elliptical": 8,
+    "unbarred spiral": 8,
+    "round elliptical": 8,
+    "edge-on": 8,
+    "irregular": 8,
+    "merger": 8
+  },
+  "manifest_sha256": "c5b2a84a1ca447400c18c88da53f74d71f0b9d0d723ebcb1271f6bdd3af7b870"
+}

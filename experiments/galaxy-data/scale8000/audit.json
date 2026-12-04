@@ -1,0 +1,23 @@
+{
+  "revision": "63c32b9ec566fc784ec389cd436ee593b86854ac",
+  "split": "train",
+  "seed": "astrosight-independent-train-scale-8000-v1",
+  "rows": 8000,
+  "classes": {
+    "A": 1000,
+    "B": 1000,
+    "C": 1000,
+    "D": 1000,
+    "E": 1000,
+    "F": 1000,
+    "G": 1000,
+    "H": 1000
+  },
+  "existing_ids_excluded": 4416,
+  "official_test_ids_excluded": 11088,
+  "disjoint_by": [
+    "source_asset_id",
+    "RGB pixels"
+  ],
+  "manifest_sha256": "a738ec897d9db8959af5917b9cdc453419f4805e2ef1607e0c7dd9fe66dea883"
+}

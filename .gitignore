@@ -1,0 +1,22 @@
+# Images and data files. experiments/.gitignore has the experiment-specific rules.
+*.jpg
+*.jpeg
+*.npy
+*.npz
+*.parquet
+*.tar
+*.zip
+*.bin
+!fieldtest/site/img/raw/*.jpg
+!figures/out/*.jpg
+
+# Locks, caches, OS and editor files, secrets
+lock
+*-lock
+*.lock
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.env
+.env.*

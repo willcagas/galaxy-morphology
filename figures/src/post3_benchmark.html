@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+:root{--bg:#08080c;--p1:#101017;--p2:#1a1a24;--line:#272733;--ink:#f2f0f7;--mute:#a7a3b6;--dim:#77738a;--gold:#f0c98a;--blue:#93b3ff;--hot:#ff5d84}
+*{box-sizing:border-box;margin:0}
+html,body{width:1600px;height:900px;background:var(--bg);color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+h1{font:500 56px/1.05 Jost,sans-serif;letter-spacing:-.02em}
+.sub{color:var(--mute);font-size:26px;line-height:1.35;margin-top:14px}
+.tile{background:#000;border-radius:6px;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.px img{image-rendering:pixelated}
+.tag{position:absolute;right:72px;bottom:40px;color:var(--dim);font-size:20px}
+
+.w{padding:84px 72px 0}
+.t{display:flex;justify-content:space-between;align-items:baseline}
+.t p{color:var(--mute);font-size:24px}
+.plot{position:relative;margin:44px 0 0 64px;height:470px}
+.gl{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.gl span{position:absolute;left:-60px;top:-14px;color:var(--dim);font-size:20px;width:44px;text-align:right}
+.cols{position:absolute;inset:0;display:grid;grid-template-columns:1fr 40px 1fr 1fr 1fr 40px 1fr 1fr;gap:28px;padding:0 10px}
+.c{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
+.bw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;width:100%}
+.bar{width:132px;background:#5b5970;border-radius:6px 6px 0 0}
+.v{font:500 40px/1 Jost,sans-serif;margin-bottom:12px}
+.q .bar{background:var(--hot)}.q .v{color:var(--hot)}
+.b .bar{background:#34333f}
+.jev .bar{background:#8f86b8}.jev .v{color:#c9c3e3}.gem .bar{background:#5f7fc4}.cla .bar{background:#b9775c}.oai .bar{background:#2f9e7c}.b .v{color:var(--mute)}
+.nm{position:absolute;top:100%;margin-top:18px;text-align:center;line-height:1.3;white-space:nowrap}
+.nm b{display:block;font-size:24px;font-weight:600}
+.nm span{display:block;font-size:22px}
+.nm em{display:block;font-style:normal;color:var(--dim);font-size:19px;margin-top:2px}
+.q .nm b,.q .nm span{color:var(--hot)}
+.b .nm b,.b .nm span{color:var(--mute)}
+.grp{position:absolute;top:calc(100% + 126px);border-top:2px solid #3a3946;text-align:center;padding-top:12px;color:#a7a3b6;font-size:20px;letter-spacing:.04em}.grp:before,.grp:after{content:"";position:absolute;top:-9px;height:9px;border-left:2px solid #3a3946}.grp:before{left:-2px}.grp:after{right:0}.grp.us{color:#ff5d84}</style></head><body><div class="w"><div class="t"><p>Top-1 accuracy (%)</p></div><div class="plot"><div class="gl" style="bottom:0.0px"><span>0</span></div><div class="gl" style="bottom:117.5px"><span>20</span></div><div class="gl" style="bottom:235.0px"><span>40</span></div><div class="gl" style="bottom:352.5px"><span>60</span></div><div class="gl" style="bottom:470.0px"><span>80</span></div><div class="cols"><div class="c q"><div class="bw"><div class="v">67.5</div><div class="bar" style="height:396.5625px"></div></div><div class="nm"><b>Qwen3.5-4B</b><span>+ decision training</span><em>no reasoning</em></div></div><div></div><div class="c gem"><div class="bw"><div class="v">53.1</div><div class="bar" style="height:311.96250000000003px"></div></div><div class="nm"><b>Gemini 4 Carbon</b><em>medium reasoning</em></div></div><div class="c cla"><div class="bw"><div class="v">47.8</div><div class="bar" style="height:280.825px"></div></div><div class="nm"><b>Claude Opus 5.5</b><em>medium reasoning</em></div></div><div class="c oai"><div class="bw"><div class="v">41.9</div><div class="bar" style="height:246.16249999999997px"></div></div><div class="nm"><b>GPT-6 Astra</b><em>medium reasoning</em></div></div><div></div><div class="c jev"><div class="bw"><div class="v">33.8</div><div class="bar" style="height:198.28px"></div></div><div class="nm"><b>Jev 1.14</b><span>TypeSafe</span><em>zero-shot decision</em></div></div><div class="c b"><div class="bw"><div class="v">28.4</div><div class="bar" style="height:166.85px"></div></div><div class="nm"><b>Qwen3.5-4B</b><span>baseline</span><em>no reasoning</em></div></div></div><div class="grp us" style="left:10px;width:182.67px">Ours</div><div class="grp " style="left:288.67px;width:604.00px">Frontier models</div><div class="grp " style="left:988.67px;width:393.33px">Baselines</div></div></div></body></html>

@@ -1,0 +1,83 @@
+{
+  "protocol_sha256": "93ee5c21ccbcb0bcd4e61dda2eb5f0d6e6a3a1017b04babee7bbf579e02a07de",
+  "script_sha256": "54ed522755e2933f317053973bd0dfb5a849134be1cc7107bcabf5d0f0bcc118",
+  "n_exposures": 1024,
+  "n_unique": 774,
+  "nominal_l2_coefficient": 0.009765625,
+  "fits": {
+    "log": {
+      "iterations": 725,
+      "objective": 0.1533890303305105,
+      "gradient_max": 8.726218479628783e-07,
+      "solver_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    "brier": {
+      "iterations": 954,
+      "objective": 0.06640543666160605,
+      "gradient_max": 9.135579574114545e-07,
+      "solver_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    }
+  },
+  "evaluation": {
+    "validation_256": {
+      "log": {
+        "correct": 146,
+        "n": 256,
+        "log_loss": 1.6742322028001273,
+        "half_brier": 0.3290424321489704
+      },
+      "brier": {
+        "correct": 141,
+        "n": 256,
+        "log_loss": 1.3946296270172915,
+        "half_brier": 0.31599316924278376
+      },
+      "original_sklearn_log": {
+        "correct": 146,
+        "decisions_equal_strict_scipy_log": 256
+      },
+      "brier_minus_log": {
+        "probe_only": 8,
+        "comparator_only": 13,
+        "both_correct": 133,
+        "both_wrong": 102,
+        "probe_minus_comparator": -0.01953125,
+        "stratified_bootstrap_95": [
+          -0.0546875,
+          0.015625
+        ],
+        "mcnemar_exact_two_sided": 0.38331031799316406
+      }
+    },
+    "retrospective_official_256": {
+      "log": {
+        "correct": 152,
+        "n": 256,
+        "log_loss": 1.4573964659437473,
+        "half_brier": 0.3041912792028516
+      },
+      "brier": {
+        "correct": 146,
+        "n": 256,
+        "log_loss": 1.2599048899616694,
+        "half_brier": 0.28881068972931595
+      },
+      "original_sklearn_log": {
+        "correct": 152,
+        "decisions_equal_strict_scipy_log": 256
+      },
+      "brier_minus_log": {
+        "probe_only": 6,
+        "comparator_only": 12,
+        "both_correct": 140,
+        "both_wrong": 98,
+        "probe_minus_comparator": -0.0234375,
+        "stratified_bootstrap_95": [
+          -0.0546875,
+          0.0078125
+        ],
+        "mcnemar_exact_two_sided": 0.237884521484375
+      }
+    }
+  }
+}

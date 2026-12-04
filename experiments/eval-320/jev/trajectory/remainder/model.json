@@ -1,0 +1,17 @@
+{
+  "base_model_slug": "typesafe/jev-1.14",
+  "checkpoint": null,
+  "input_modalities": [
+    "text",
+    "image"
+  ],
+  "max_context_tokens": null,
+  "model_name": "Jev 1.14",
+  "pricing": {
+    "input": 0.0546,
+    "output": 0.0,
+    "train": null
+  },
+  "supports_decisions": true,
+  "supports_generations": false
+}

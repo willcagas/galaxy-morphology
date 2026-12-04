@@ -1,0 +1,32 @@
+{
+  "comparison": "Retrospective re-score of the authors\u2019 older Gemini 2.5 Flash release. No new Gemini inference. Distinct model and generation protocol from a current Gemini Pro comparison.",
+  "published_source_json": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/General-purpose%20MLLM_experiment/gemini_flash_galaxy_classification_results.json",
+  "published_source_classifier": "https://github.com/ACMISLab/AstroSight/blob/51d7deebc9c15ec01b14c3b9e268b2a8b8b68081/General-purpose%20MLLM_experiment/gemini_flash_galaxy_classifier.py",
+  "github_release_blob_sha1": "7dd87c78b6ba96780a6da303970000eb9f2db4e8",
+  "published_results_sha256": "86de32124e66f735e04e81553eb72c8b483b1f83287ebd8b7fba6d0ead4730ce",
+  "confirmation_key_sha256": "d5338450804f9ae50274adbe01ed168c998cbb2df8dd713ffa193b8c04f24ee7",
+  "candidate_results_sha256": "0db2ab15d66681889ae1810d5eee0e7e1dba9e8cb81f5f48c4a6c81b439642ef",
+  "model_declared_by_authors": "Gemini-2.5-flash (Google AI)",
+  "authors_inference": {
+    "endpoint": "https://api.gptsapi.net/v1",
+    "model_id": "gemini-2.5-flash",
+    "output_token_limit": 20,
+    "temperature": 0.1
+  },
+  "join": "Unique numeric SDSS/GZ2 asset ID from the stem of each released image_path matched to source_asset_id. Official 38B label, Flash true_label and frozen answer verified.",
+  "n_official_ids_aligned": 11088,
+  "full_release_correct": 1511,
+  "full_release_total": 11088,
+  "full_release_accuracy_percent": 13.627344877344877,
+  "n_sample": 320,
+  "qwen_correct": 216,
+  "gemini_flash_correct": 37,
+  "gemini_flash_accuracy_percent": 11.5625,
+  "flash_raw_answers_beginning_with_matching_letter_and_colon": 320,
+  "paired": {
+    "both_correct": 25,
+    "only_qwen": 191,
+    "only_published_flash": 12,
+    "both_wrong": 92
+  }
+}

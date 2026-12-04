@@ -1,0 +1,6 @@
+/padded/
+/results/
+/trajectory/*/bundle/
+/trajectory/*/raw/
+/trajectory/*/locks/
+/trajectory/watcher/

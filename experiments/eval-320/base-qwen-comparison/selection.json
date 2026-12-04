@@ -1,0 +1,17 @@
+{
+  "budget_usd": 1.0,
+  "checkpoint": null,
+  "digest": "5481e4e0fd4df695b18255557a76b336277d5457ae066d100ad5e514fecaf7c2",
+  "input_sha256": "d1e89eb03f764664431675779995a8784ba8c47f12ee79d71f9608cb3b57818a",
+  "settings": {
+    "base": {
+      "image_max_pixels": 50176,
+      "max_output_tokens_per_turn": 256,
+      "reasoning_effort": "off",
+      "temperature": 0.0,
+      "trajectory_timeout_seconds": 900,
+      "val_max_concurrent_trajectories": 6,
+      "val_trajectories_per_task": 1
+    }
+  }
+}

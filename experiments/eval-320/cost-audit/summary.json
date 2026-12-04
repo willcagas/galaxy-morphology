@@ -1,0 +1,128 @@
+{
+  "all_identified_galaxy_train_eval_costs": {
+    "grading_usd": 0.0,
+    "inference_usd": 6.976273406400001,
+    "sandbox_usd": 8.763650818350001,
+    "total_usd": 24.859394791150002,
+    "training_usd": 9.1194705664
+  },
+  "all_identified_galaxy_train_eval_runs": 29,
+  "as_of_utc": "2026-12-03T18:41:52.370854+00:00",
+  "authors_dataset": "https://huggingface.co/datasets/kk1999ddk/galaxy-morphology-classification",
+  "authors_repository": "https://github.com/ACMISLab/AstroSight",
+  "billing_scope": "Trajectory posted 30-day run totals, which can update later. Includes evaluation runtime. Per thousand scales observed costs by 1000/320.",
+  "dataset": "AstroSight eight-class Galaxy Zoo 2 (GZ2) Galaxy Morphology Classification",
+  "google_scope": "Gemini is billed by Google. Use completed receipt token cost at Standard list prices and a separate upper bound for the two interrupted requests.",
+  "lineage_distinct": 8000,
+  "lineage_steps": 250,
+  "lineage_total": {
+    "grading_usd": 0.0,
+    "inference_usd": 0.0,
+    "sandbox_usd": 6.5622199309500004,
+    "total_usd": 13.10303702535,
+    "training_usd": 6.5408170944
+  },
+  "lineage_training": [
+    {
+      "distinct": 3072,
+      "grading_usd": 0.0,
+      "inference_usd": 0.0,
+      "run_id": "trn_cb3b8de9c94b4aea8de89e8baccfa45d",
+      "sandbox_usd": 3.8886523783166664,
+      "stage": "initial",
+      "steps": 96,
+      "total_usd": 6.382999674316667,
+      "training_usd": 2.494347296
+    },
+    {
+      "distinct": 1024,
+      "grading_usd": 0.0,
+      "inference_usd": 0.0,
+      "run_id": "trn_90f51ed4f4fd49eaab683e48bf42e653",
+      "sandbox_usd": 0.7893165305500002,
+      "stage": "plus32",
+      "steps": 32,
+      "total_usd": 1.65550899135,
+      "training_usd": 0.8661924608000001
+    },
+    {
+      "distinct": 3904,
+      "grading_usd": 0.0,
+      "inference_usd": 0.0,
+      "run_id": "trn_68b2796112ac45e78c8b5f8b4f5dcadb",
+      "sandbox_usd": 1.8842510220833335,
+      "stage": "to8000",
+      "steps": 122,
+      "total_usd": 5.064528359683334,
+      "training_usd": 3.1802773376000006
+    }
+  ],
+  "local_launch_ids_missing_billing": [
+    "evr_234dd3541ecb4919a13290c63be794a2"
+  ],
+  "original_galaxy_zoo_catalog": "https://doi.org/10.1093/mnras/stt1458",
+  "original_survey": "Sloan Digital Sky Survey",
+  "same_320": {
+    "astra": {
+      "grading_usd": 0.0,
+      "inference_only_usd_per_thousand": 6.119953125,
+      "inference_usd": 1.958385,
+      "n": 320,
+      "run_id": "evr_b86b1aab774b4994baf3efed180e6ed7",
+      "sandbox_usd": 0.05736919806666666,
+      "total_usd": 2.015754198066667,
+      "training_usd": 0.0,
+      "usd_per_thousand": 6.299231868958334
+    },
+    "base": {
+      "estimated_token_usd_excludes_runtime": 0.027681792,
+      "estimated_token_usd_per_thousand": 0.0865056,
+      "n": 320,
+      "run_id": "evr_234dd3541ecb4919a13290c63be794a2",
+      "status": "awaiting completed billing row"
+    },
+    "candidate": {
+      "grading_usd": 0.0,
+      "inference_only_usd_per_thousand": 0.05602688,
+      "inference_usd": 0.0179286016,
+      "n": 320,
+      "run_id": "evr_5d84e860650445f79e10256f9687e961",
+      "sandbox_usd": 0.37106121126666664,
+      "total_usd": 0.3889898128666667,
+      "training_usd": 0.0,
+      "usd_per_thousand": 1.2155931652083334
+    },
+    "opus": {
+      "grading_usd": 0.0,
+      "inference_only_usd_per_thousand": 4.33070625,
+      "inference_usd": 1.3858260000000002,
+      "n": 320,
+      "run_id": "evr_4e84e401fe1f40a8b4e2ffe9572f656c",
+      "sandbox_usd": 0.05339937846666667,
+      "total_usd": 1.4392253784666666,
+      "training_usd": 0.0,
+      "usd_per_thousand": 4.4975793077083335
+    }
+  },
+  "same_320_google": {
+    "completed_responses_usd": 3.70612,
+    "completed_responses_usd_per_thousand": 11.581624999999999,
+    "including_interruptions_usd_per_thousand_upper_bound": 12.708025000000001,
+    "including_interruptions_usd_upper_bound": 4.066568,
+    "model": "Gemini 4 Carbon",
+    "n": 320
+  },
+  "separate_galaxy_training_runs": [
+    "trn_02bd7eb127134ecd9c183e475959c67f",
+    "trn_5cdb51a662bb45e9b1f57c83f6411cee",
+    "trn_7eddef3875f04fcc87eb8c0df9a36076"
+  ],
+  "separate_galaxy_training_total": {
+    "grading_usd": 0.0,
+    "inference_usd": 0.0,
+    "sandbox_usd": 1.2990567272000002,
+    "total_usd": 3.8777101992,
+    "training_usd": 2.5786534719999996
+  },
+  "specialist_scope": "Used the authors' released predictions; their inference cost was not provided."
+}

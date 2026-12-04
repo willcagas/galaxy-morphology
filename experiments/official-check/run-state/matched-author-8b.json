@@ -1,0 +1,20 @@
+{
+  "model": "Authors' InternVL2.5-8B LoRA",
+  "archive_git_blob": "044dbbd583b085b3a2251b364eff329f58b1132d",
+  "published_correct": 8970,
+  "published_n": 11088,
+  "matched_correct": 209,
+  "matched_n": 256,
+  "comparisons": {
+    "astra": {
+      "author_only": 100,
+      "frontier_only": 12,
+      "author_minus_frontier_pp": 34.375
+    },
+    "opus": {
+      "author_only": 80,
+      "frontier_only": 17,
+      "author_minus_frontier_pp": 24.609375
+    }
+  }
+}

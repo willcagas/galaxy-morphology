@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+:root{--bg:#08080c;--p1:#101017;--p2:#1a1a24;--line:#272733;--ink:#f2f0f7;--mute:#a7a3b6;--dim:#77738a;--gold:#f0c98a;--blue:#93b3ff;--hot:#ff5d84}
+*{box-sizing:border-box;margin:0}
+html,body{width:1600px;height:900px;background:var(--bg);color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+h1{font:500 56px/1.05 Jost,sans-serif;letter-spacing:-.02em}
+.sub{color:var(--mute);font-size:26px;line-height:1.35;margin-top:14px}
+.tile{background:#000;border-radius:6px;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.px img{image-rendering:pixelated}
+.tag{position:absolute;right:72px;bottom:40px;color:var(--dim);font-size:20px}
+
+.w{display:grid;grid-template-columns:600px 1fr;gap:72px;padding:0 72px;height:100%;align-items:center}
+.g .tile{width:600px;height:600px}
+.g p{color:var(--mute);font-size:26px;margin-top:18px}.g p b{color:var(--hot);font-weight:600}
+.tb{display:grid;grid-template-columns:300px 1fr 74px 1fr 74px;column-gap:18px;align-items:center}
+.tb .hd{font:600 24px Inter,sans-serif;color:var(--mute);padding-bottom:18px;white-space:nowrap}
+.tb .lab{font-size:27px;color:var(--mute);height:64px;display:flex;align-items:center}
+.tb .tk{height:16px;background:var(--p2);border-radius:3px}
+.tb .tk i{display:block;height:100%;background:#5b5970;border-radius:3px}
+.tb .v{font-size:27px;color:var(--mute);text-align:right;font-weight:500}
+.tb .tr{color:var(--ink);font-weight:600}.tb .tr.v{color:var(--hot)}.tb .tk.tr i{background:var(--hot)}
+</style></head><body><div class="w"><div class="g"><div class="tile"><img src="../../fieldtest/site/img/hd/h-6a735d6e17458e83.webp"></div><p>Galaxy Zoo label: <b>barred spiral</b></p></div><div><div class="tb"><div class="hd">P(class | image)</div><div class="hd" style="grid-column:span 2">Baseline</div><div class="hd" style="grid-column:span 2;color:#ff5d84">Post-trained (RLCD)</div><div class="lab">Round elliptical</div><span class="tk"><i style="width:8.3%"></i></span><b class="v">8%</b><span class="tk"><i style="width:0.5%"></i></span><b class="v">0%</b><div class="lab">In-between elliptical</div><span class="tk"><i style="width:32.9%"></i></span><b class="v">33%</b><span class="tk"><i style="width:1.6%"></i></span><b class="v">2%</b><div class="lab">Cigar-shaped elliptical</div><span class="tk"><i style="width:32.9%"></i></span><b class="v">33%</b><span class="tk"><i style="width:1.1%"></i></span><b class="v">1%</b><div class="lab">Edge-on disk</div><span class="tk"><i style="width:22.6%"></i></span><b class="v">23%</b><span class="tk"><i style="width:2.1%"></i></span><b class="v">2%</b><div class="lab tr">Barred spiral</div><span class="tk tr"><i style="width:0.8%"></i></span><b class="v tr">1%</b><span class="tk tr"><i style="width:79.2%"></i></span><b class="v tr">79%</b><div class="lab">Unbarred spiral</div><span class="tk"><i style="width:0.2%"></i></span><b class="v">0%</b><span class="tk"><i style="width:10.7%"></i></span><b class="v">11%</b><div class="lab">Irregular</div><span class="tk"><i style="width:1.9%"></i></span><b class="v">2%</b><span class="tk"><i style="width:4.5%"></i></span><b class="v">4%</b><div class="lab">Merger</div><span class="tk"><i style="width:0.5%"></i></span><b class="v">0%</b><span class="tk"><i style="width:0.3%"></i></span><b class="v">0%</b></div></div></div></body></html>

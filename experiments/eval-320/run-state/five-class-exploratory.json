@@ -1,0 +1,47 @@
+{
+  "design": "Retrospective five-class regrouping of the frozen checkpoint\u2019s blind predictions on the AstroSight fresh 320. This is a different dataset and protocol from the published five-class CvT test.",
+  "source_checkpoint": "cpt_d14dc0c9-652a-4915-a336-71d53484c59e",
+  "source_predictions_sha256": "0db2ab15d66681889ae1810d5eee0e7e1dba9e8cb81f5f48c4a6c81b439642ef",
+  "source_answer_key_sha256": "d5338450804f9ae50274adbe01ed168c998cbb2df8dd713ffa193b8c04f24ee7",
+  "probability_groups": {
+    "round smooth": "A",
+    "in-between smooth": "B",
+    "cigar-shaped smooth": "C",
+    "edge-on": "D",
+    "spiral": "EF"
+  },
+  "rule": "Keep ground-truth A-F; zero out the out-of-scope G and H probabilities, add E and F probability, and take largest of five sums.",
+  "tie_count": 6,
+  "original_n": 320,
+  "excluded_irregular": 35,
+  "excluded_merger": 8,
+  "eligible": 277,
+  "correct": 216,
+  "accuracy": 0.779783393501805,
+  "eight_class_correct_on_same_eligible": 197,
+  "by_class": {
+    "round smooth": {
+      "n": 53,
+      "correct": 48
+    },
+    "in-between smooth": {
+      "n": 40,
+      "correct": 17
+    },
+    "cigar-shaped smooth": {
+      "n": 57,
+      "correct": 44
+    },
+    "edge-on": {
+      "n": 37,
+      "correct": 30
+    },
+    "spiral": {
+      "n": 90,
+      "correct": 77
+    }
+  },
+  "tie_rule": "On exact equality take the first of A, B, C, D, E+F in original choice order.",
+  "ties_chosen_correct": 3,
+  "ties_with_true_class_among_maxima": 4
+}

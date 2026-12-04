@@ -1,0 +1,32 @@
+{
+  "choices": "Native A through H; use returned choice after verifying it is tied for the highest or less than 1e-6 below it. Original grading function reused, exact full-vector Brier recorded.",
+  "eval_ids": {
+    "313": "evr_871dc7277e1041afbe528dd70f0a5a8f",
+    "417": "evr_05cba21f24fd463da479a5293f1c4cd6"
+  },
+  "image_hash_check": "All original JPEG hashes and RGB pixel hashes matched between the training-validation manifest and the published tasks.",
+  "inputs_sha256": "b3dea8cf66db014ebe27e86688bc2c2aa51dc626631a417b8a54f18c3dddd824",
+  "key_sha256": "a227b3f4163b8d1136cacefce014649c65c4c654d3bf8f1f2d334856bd863e65",
+  "model_and_runtime_options": {
+    "image_max_pixels": 50176,
+    "max_output_tokens_per_trajectory": 262142,
+    "max_output_tokens_per_turn": 256,
+    "max_turns_per_trajectory": 200,
+    "reasoning_effort": "off",
+    "temperature": 0.0,
+    "top_k": -1,
+    "top_p": 1.0,
+    "trajectory_timeout_seconds": 300,
+    "val_max_concurrent_trajectories": 8,
+    "val_trajectories_per_task": 1
+  },
+  "n": 256,
+  "original_global_step": 250,
+  "original_local_step": 122,
+  "original_records_sha256": "06da0921ed59be8e3bedbc5fea687f2a8ce231bcce9cfddf7e6da7627b5acec5",
+  "original_training_run": "trn_68b2796112ac45e78c8b5f8b4f5dcadb",
+  "resolved_op_mode": "8 concurrent requests per run; base validation ran up to 16. Same decision and temperature, top-k/top-p, token limits, and timeout.",
+  "runtime_bundle_sha256": "81ae6ab69f71b119bdf3da14bd868811a3e0e13d82f847ac0347fc8f7e3e37b3",
+  "scope": "Repeated checkpoint-selection validation. The separate 320-image panel is excluded.",
+  "source_benchmark": "bm_b60c03744ff8405ca68275c019e5b3ae"
+}

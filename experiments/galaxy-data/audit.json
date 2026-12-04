@@ -1,0 +1,62 @@
+{
+  "any_selected_pixel_sha256_also_in_published_test": false,
+  "counts": {
+    "screen": 64,
+    "train": 4096,
+    "validation": 256
+  },
+  "manifests_sha256": {
+    "screen": "78c87a32a207a08840021cb368af9dd4fcbd88f85e477d73bac6d10e7062a2b1",
+    "train": "c04b58b678be35c584fe908ceff7a17c3247b2fa8d8e9acf428c267a842f6538",
+    "validation": "c1fcb6cc2be9f129c0ac39c2d63728cf879ecfadaaab6dd3a589e83403696cdd"
+  },
+  "ordering": "SHA256 seeded per class; first 32 unique reserved for validation, next 512 for training. Each eight-row block spans all eight classes.",
+  "per_class": {
+    "screen": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "D": 8,
+      "E": 8,
+      "F": 8,
+      "G": 8,
+      "H": 8
+    },
+    "train": {
+      "A": 512,
+      "B": 512,
+      "C": 512,
+      "D": 512,
+      "E": 512,
+      "F": 512,
+      "G": 512,
+      "H": 512
+    },
+    "validation": {
+      "A": 32,
+      "B": 32,
+      "C": 32,
+      "D": 32,
+      "E": 32,
+      "F": 32,
+      "G": 32,
+      "H": 32
+    }
+  },
+  "previous_screen_manifest_sha256": "c5b2a84a1ca447400c18c88da53f74d71f0b9d0d723ebcb1271f6bdd3af7b870",
+  "published_test_access": "Used for image identity only. No label or prediction used in selection or scoring.",
+  "published_test_row_count": 11088,
+  "seed": "astrosight-qwen35-4b-galaxy-pilot-20261202-v1",
+  "skipped_duplicate_candidates": {},
+  "source_dataset_revision": "63c32b9ec566fc784ec389cd436ee593b86854ac",
+  "source_files_sha256": {
+    "test.jsonl": "a017dbe7cac2a009a55a814ae817da5283442c7b11de339a895df11a44932aa0",
+    "test.parquet": "b6af2f1fe6310765515f0b4140c445757d66567d71752f792079f7cee37e9faf",
+    "train.jsonl": "499c7bcec55f5ca768504e7bf10a771f7861a1e01af4268d55e68581dc7bdb4c",
+    "train.parquet": "84f0b41493a26bb3ac2889f6081581ec14295055f6d47a173fc4893a6c0f977d"
+  },
+  "source_id_revision": "a358413fccca3e6f4ce0ce2086a98a8a327598b2",
+  "source_images_used": "All 3 subsets drawn from the authors' training release. Original fixed 64 preserved.",
+  "source_train_unique_asset_ids": 44352,
+  "unique_test_pixel_hashes": 11088
+}

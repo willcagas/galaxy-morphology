@@ -1,0 +1,8 @@
+{
+  "training_run_id": "trn_68b2796112ac45e78c8b5f8b4f5dcadb",
+  "step_index": 122,
+  "checkpoint_id": "cpt_d14dc0c9-652a-4915-a336-71d53484c59e",
+  "base_model_slug": "Qwen/Qwen3.5-4B",
+  "created_at": "2026-12-03T11:04:24.504247Z",
+  "is_deployable": true
+}

@@ -1,0 +1,49 @@
+{
+  "budget_usd": 7.0,
+  "checkpoint": "cpt_b77873c9-f481-4dc1-950d-fe7690406050",
+  "digest": "f229722f99f52537cb2b38371a2ccfe1fb60951bda00343f918a5780117a3584",
+  "input_sha256": "b3dea8cf66db014ebe27e86688bc2c2aa51dc626631a417b8a54f18c3dddd824",
+  "parser_sha256": "40fe707c330645bd41098fffd101777abbf61ff2e2ce53b302b4afdb1627f432",
+  "protocol_sha256": "17e97cd84d7815daeaa3c0c7f3bfd813bf69932cda916229f365fa3287ed1dce",
+  "runner_sha256": "3971a2e30455753d387d51bbec641ae02dd127992b2782e03b3d7c571afabe3f",
+  "scorer_sha256": "f2a7bb0b8a81020cfa4fb7fdcd3f74a570027b026f69ae16a8d29670f48d3be5",
+  "settings": {
+    "astra": {
+      "image_max_pixels": 50176,
+      "max_output_tokens_per_turn": 8192,
+      "reasoning_effort": "medium",
+      "temperature": 0.0,
+      "trajectory_timeout_seconds": 600,
+      "val_max_concurrent_trajectories": 4,
+      "val_trajectories_per_task": 1
+    },
+    "base": {
+      "image_max_pixels": 50176,
+      "max_output_tokens_per_turn": 256,
+      "reasoning_effort": "off",
+      "temperature": 0.0,
+      "trajectory_timeout_seconds": 900,
+      "val_max_concurrent_trajectories": 6,
+      "val_trajectories_per_task": 1
+    },
+    "candidate": {
+      "image_max_pixels": 50176,
+      "max_output_tokens_per_turn": 256,
+      "reasoning_effort": "off",
+      "temperature": 0.0,
+      "trajectory_timeout_seconds": 900,
+      "val_max_concurrent_trajectories": 6,
+      "val_trajectories_per_task": 1
+    },
+    "opus": {
+      "image_max_pixels": 50176,
+      "max_output_tokens_per_turn": 8192,
+      "reasoning_effort": "medium",
+      "temperature": 0.0,
+      "trajectory_timeout_seconds": 600,
+      "val_max_concurrent_trajectories": 4,
+      "val_trajectories_per_task": 1
+    }
+  },
+  "train_run": "trn_7eddef3875f04fcc87eb8c0df9a36076"
+}

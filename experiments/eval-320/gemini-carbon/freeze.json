@@ -1,0 +1,10 @@
+{
+  "route": "Google Gemini Developer API",
+  "model": "gemini-4-carbon",
+  "manifest": "d1e89eb03f764664431675779995a8784ba8c47f12ee79d71f9608cb3b57818a",
+  "prompt_and_parser": "40fe707c330645bd41098fffd101777abbf61ff2e2ce53b302b4afdb1627f432",
+  "protocol": "175a2380f48b352734a8434bfb90d85bd699bdc664396aebbec327c38e9da317",
+  "runner": "82a8e529b48d89aab242735772cc107f15c39fc31710d57ebd739e531baf70eb",
+  "max_output": 8192,
+  "cap_microdollars": 5000000
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}
+html,body{width:1600px;height:900px;background:#08080c;color:#f2f0f7;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden;position:relative}
+.top{position:absolute;right:72px;top:72px;color:#a7a3b6;font-size:24px}
+.lg{position:absolute;left:74px;top:72px;display:flex;gap:36px;color:#a7a3b6;font-size:22px;align-items:center}
+.lg i{display:inline-block;width:18px;height:18px;border-radius:3px;margin-right:10px;vertical-align:-3px}
+.lg s{display:inline-block;width:34px;border-top:3px dashed #f2f0f7;margin-right:10px;vertical-align:5px}
+svg{position:absolute;left:0;top:0}
+.gl{stroke:#272733;stroke-width:1} .ax{fill:#77738a;font:19px Inter} .bl{fill:#f2f0f7;font:500 24px Inter}
+.u{fill:#4a4858} .t{fill:#ff5d84}
+.tick{stroke:#f2f0f7;stroke-width:3;stroke-dasharray:9 6}
+.v{font:500 34px Jost} .uv{fill:#a7a3b6} .tv{fill:#ff5d84}
+</style></head><body>
+<p class="top">Top-1 accuracy (%)</p>
+<div class="lg"><span><i style="background:#ff5d84"></i>Trained</span><span><i style="background:#4a4858"></i>Untrained</span><span><s></s>How sure it said it was</span></div>
+<svg width="1600" height="900" xmlns="http://www.w3.org/2000/svg">
+<line x1="150" x2="1528" y1="690.0" y2="690.0" class="gl"/><text x="134" y="697.0" class="ax" text-anchor="end">0</text>
+<line x1="150" x2="1528" y1="588.0" y2="588.0" class="gl"/><text x="134" y="595.0" class="ax" text-anchor="end">20</text>
+<line x1="150" x2="1528" y1="486.0" y2="486.0" class="gl"/><text x="134" y="493.0" class="ax" text-anchor="end">40</text>
+<line x1="150" x2="1528" y1="384.0" y2="384.0" class="gl"/><text x="134" y="391.0" class="ax" text-anchor="end">60</text>
+<line x1="150" x2="1528" y1="282.0" y2="282.0" class="gl"/><text x="134" y="289.0" class="ax" text-anchor="end">80</text>
+<line x1="150" x2="1528" y1="180.0" y2="180.0" class="gl"/><text x="134" y="187.0" class="ax" text-anchor="end">100</text>
+<rect x="190.2" y="575.5" width="120" height="114.5" rx="5" class="u"/>
+<line x1="182.2" x2="318.2" y1="520.8" y2="520.8" class="tick"/>
+<text x="250.2" y="561.5" class="v uv" text-anchor="middle">22%</text>
+<rect x="334.2" y="498.8" width="120" height="191.2" rx="5" class="t"/>
+<line x1="326.2" x2="462.2" y1="516.1" y2="516.1" class="tick"/>
+<text x="394.2" y="484.8" class="v tv" text-anchor="middle">38%</text>
+<text x="322.2" y="734" class="bl" text-anchor="middle">under 40% sure</text>
+<text x="322.2" y="764" class="ax" text-anchor="middle">98 untrained · 24 trained</text>
+<rect x="534.8" y="535.9" width="120" height="154.1" rx="5" class="u"/>
+<line x1="526.8" x2="662.8" y1="438.7" y2="438.7" class="tick"/>
+<text x="594.8" y="521.9" class="v uv" text-anchor="middle">30%</text>
+<rect x="678.8" y="390.0" width="120" height="300.0" rx="5" class="t"/>
+<line x1="670.8" x2="806.8" y1="436.7" y2="436.7" class="tick"/>
+<text x="738.8" y="376.0" class="v tv" text-anchor="middle">59%</text>
+<text x="666.8" y="734" class="bl" text-anchor="middle">40–60% sure</text>
+<text x="666.8" y="764" class="ax" text-anchor="middle">96 untrained · 102 trained</text>
+<rect x="879.2" y="552.4" width="120" height="137.6" rx="5" class="u"/>
+<line x1="871.2" x2="1007.2" y1="334.6" y2="334.6" class="tick"/>
+<text x="939.2" y="538.4" class="v uv" text-anchor="middle">27%</text>
+<rect x="1023.2" y="331.4" width="120" height="358.6" rx="5" class="t"/>
+<line x1="1015.2" x2="1151.2" y1="336.3" y2="336.3" class="tick"/>
+<text x="1083.2" y="317.4" class="v tv" text-anchor="middle">70%</text>
+<text x="1011.2" y="734" class="bl" text-anchor="middle">60–80% sure</text>
+<text x="1011.2" y="764" class="ax" text-anchor="middle">63 untrained · 128 trained</text>
+<rect x="1223.8" y="503.8" width="120" height="186.2" rx="5" class="u"/>
+<line x1="1215.8" x2="1351.8" y1="221.5" y2="221.5" class="tick"/>
+<text x="1283.8" y="489.8" class="v uv" text-anchor="middle">37%</text>
+<rect x="1367.8" y="249.5" width="120" height="440.5" rx="5" class="t"/>
+<line x1="1359.8" x2="1495.8" y1="251.4" y2="251.4" class="tick"/>
+<text x="1427.8" y="235.5" class="v tv" text-anchor="middle">86%</text>
+<text x="1355.8" y="734" class="bl" text-anchor="middle">80%+ sure</text>
+<text x="1355.8" y="764" class="ax" text-anchor="middle">63 untrained · 66 trained</text>
+</svg></body></html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+:root{--bg:#08080c;--p1:#101017;--p2:#1a1a24;--line:#272733;--ink:#f2f0f7;--mute:#a7a3b6;--dim:#77738a;--gold:#f0c98a;--blue:#93b3ff;--hot:#ff5d84}
+*{box-sizing:border-box;margin:0}
+html,body{width:1600px;height:1000px;background:var(--bg);color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+h1{font:500 56px/1.05 Jost,sans-serif;letter-spacing:-.02em}
+.sub{color:var(--mute);font-size:26px;line-height:1.35;margin-top:14px}
+.tile{background:#000;border-radius:6px;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.px img{image-rendering:pixelated}
+.tag{position:absolute;right:72px;bottom:40px;color:var(--dim);font-size:20px}
+
+.w{padding:60px 72px}
+.key{display:flex;gap:34px;color:var(--mute);font-size:22px;margin:26px 0 18px}
+.key span{display:inline-flex;align-items:center;gap:10px}
+.d0,.d1,.dia,.ast{display:inline-block}
+.d0{width:18px;height:18px;border-radius:50%;border:3px solid #c9c5d6;background:var(--bg)}
+.d1{width:20px;height:20px;border-radius:50%;background:var(--hot)}
+.dia{width:15px;height:15px;background:var(--blue);transform:rotate(45deg)}
+.ast{width:4px;height:24px;background:var(--gold)}
+.dr{display:grid;grid-template-columns:330px 1fr 120px;gap:28px;align-items:center;height:76px;border-bottom:1px solid var(--line)}
+.dr.hl{background:linear-gradient(90deg,rgba(255,93,132,.10),transparent 70%)}
+.dl{font-size:25px;font-weight:600;padding-left:10px}.dl small{color:var(--dim);font-weight:400;font-size:20px;margin-left:10px}
+.dt{position:relative;height:40px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 25%);border-right:1px solid var(--line)}
+.dt>*{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.dt .dia{transform:translate(-50%,-50%) rotate(45deg)}
+.dt .ast{height:30px}
+.dt .seg{height:5px;transform:translateY(-50%);background:linear-gradient(90deg,#6a6880,var(--hot));border-radius:3px}
+.dv{text-align:right;color:var(--mute);font-size:22px}.dv b{color:var(--ink);font:500 30px Jost,sans-serif}
+.ax{display:grid;grid-template-columns:330px 1fr 120px;gap:28px;color:var(--dim);font-size:19px;height:28px}
+.ax div{position:relative}.ax span{position:absolute;transform:translateX(-50%)}
+.w{height:100%;display:flex;flex-direction:column;justify-content:center}</style></head><body><div class="w"><div class="key"><span><i class="d0"></i>Qwen3.5-4B baseline</span><span><i class="d1"></i>Qwen3.5-4B + decision training</span><span><i class="dia"></i>Best of Gemini, Opus, Astra</span></div><div class="ax"><div></div><div><span style="left:0;transform:none">0%</span><span style="left:25%">25%</span><span style="left:50%">50%</span><span style="left:75%">75%</span><span style="left:100%;transform:translateX(-100%)">100%</span></div><div></div></div><div class="dr"><div class="dl">Round elliptical<small>53</small></div><div class="dt"><span class="seg" style="left:50.943396226415096%;width:35.84905660377358%"></span><span class="dia" style="left:88.67924528301887%"></span><span class="d0" style="left:50.943396226415096%"></span><span class="d1" style="left:86.79245283018868%"></span></div><div class="dv"><b>46</b> / 53</div></div><div class="dr"><div class="dl">In-between elliptical<small>40</small></div><div class="dt"><span class="seg" style="left:35.0%;width:12.5%"></span><span class="dia" style="left:70.0%"></span><span class="d0" style="left:35.0%"></span><span class="d1" style="left:47.5%"></span></div><div class="dv"><b>19</b> / 40</div></div><div class="dr"><div class="dl">Cigar-shaped elliptical<small>57</small></div><div class="dt"><span class="seg" style="left:17.543859649122805%;width:59.649122807017534%"></span><span class="dia" style="left:59.64912280701754%"></span><span class="d0" style="left:17.543859649122805%"></span><span class="d1" style="left:77.19298245614034%"></span></div><div class="dv"><b>44</b> / 57</div></div><div class="dr"><div class="dl">Edge-on disk<small>37</small></div><div class="dt"><span class="seg" style="left:75.67567567567568%;width:5.4054054054054035%"></span><span class="dia" style="left:89.1891891891892%"></span><span class="d0" style="left:75.67567567567568%"></span><span class="d1" style="left:81.08108108108108%"></span></div><div class="dv"><b>30</b> / 37</div></div><div class="dr hl"><div class="dl">Barred spiral<small>47</small></div><div class="dt"><span class="seg" style="left:0.0%;width:63.829787234042556%"></span><span class="dia" style="left:23.404255319148938%"></span><span class="d0" style="left:0.0%"></span><span class="d1" style="left:63.829787234042556%"></span></div><div class="dv"><b>30</b> / 47</div></div><div class="dr"><div class="dl">Unbarred spiral<small>43</small></div><div class="dt"><span class="seg" style="left:2.3255813953488373%;width:62.79069767441861%"></span><span class="dia" style="left:53.48837209302325%"></span><span class="d0" style="left:2.3255813953488373%"></span><span class="d1" style="left:65.11627906976744%"></span></div><div class="dv"><b>28</b> / 43</div></div><div class="dr"><div class="dl">Irregular<small>35</small></div><div class="dt"><span class="seg" style="left:14.285714285714285%;width:22.85714285714286%"></span><span class="dia" style="left:25.71428571428571%"></span><span class="d0" style="left:14.285714285714285%"></span><span class="d1" style="left:37.142857142857146%"></span></div><div class="dv"><b>13</b> / 35</div></div><div class="dr"><div class="dl">Merger<small>8</small></div><div class="dt"><span class="seg" style="left:75.0%;width:0.0%"></span><span class="dia" style="left:87.5%"></span><span class="d0" style="left:75.0%"></span><span class="d1" style="left:75.0%"></span></div><div class="dv"><b>6</b> / 8</div></div></div></body></html>

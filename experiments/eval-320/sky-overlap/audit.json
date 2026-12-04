@@ -1,0 +1,332 @@
+{
+  "dataset": "AstroSight eight-class Galaxy Zoo 2 (GZ2) galaxy morphology classification, SDSS images",
+  "astrosight_reference": "https://doi.org/10.1088/1538-3873/ae5f46",
+  "image_mapping_reference": "https://zenodo.org/records/3565489",
+  "catalog_reference": "https://data.galaxyzoo.org/",
+  "sources": {
+    "gz2_filename_mapping.csv": {
+      "url": "https://zenodo.org/records/3565489/files/gz2_filename_mapping.csv?download=1",
+      "sha256": "7abe9a28b18f7cbaee102383fa29efaa5e1f0b67d6b819e70164eaf9611eb2e7"
+    },
+    "gz2_hart16.csv.gz": {
+      "url": "https://gz2hart.s3.amazonaws.com/gz2_hart16.csv.gz",
+      "sha256": "48b8cf496cc7c81676a1620a832292a297701892f24aeb587f6497018afd1fa7"
+    }
+  },
+  "catalog_join": "asset_id -> SDSS DR7 objid -> Hart 2016 dr7objid, ra, dec",
+  "coordinate_units": "J2000 target centers; input degrees, great-circle separations in arcseconds",
+  "native_checkpoint": "cpt_d14dc0c9-652a-4915-a336-71d53484c59e",
+  "all_assets_with_coordinates": 55440,
+  "trained_8000_vs_frozen_320": {
+    "training_targets": 8000,
+    "test_targets": 320,
+    "training_with_coordinates": 8000,
+    "test_with_coordinates": 320,
+    "identical_dr7_target_ids": 0,
+    "pair_count_at_or_within_arcsec": {
+      "1": 0,
+      "3": 0,
+      "5": 0,
+      "10": 0,
+      "30": 1,
+      "60": 3,
+      "120": 9,
+      "180": 9
+    },
+    "distinct_test_targets_at_or_within_arcsec": {
+      "1": 0,
+      "3": 0,
+      "5": 0,
+      "10": 0,
+      "30": 1,
+      "60": 3,
+      "120": 9,
+      "180": 9
+    },
+    "closest_separation_arcsec": 10.563146481189184,
+    "closest_pair": {
+      "test": {
+        "asset_id": "159294",
+        "dr7objid": "587741726580539524",
+        "ra_deg": 189.70953369140625,
+        "dec_deg": 25.14888572692871
+      },
+      "train": {
+        "asset_id": "159293",
+        "dr7objid": "587741726580539523",
+        "ra_deg": 189.70928955078125,
+        "dec_deg": 25.145959854125977
+      }
+    },
+    "closest_pairs_within_10_arcsec": [],
+    "field_review_candidates_within_180_arcsec": [
+      {
+        "arcsec": 10.563146,
+        "test_asset": "159294",
+        "train_asset": "159293"
+      },
+      {
+        "arcsec": 45.347578,
+        "test_asset": "153371",
+        "train_asset": "153372"
+      },
+      {
+        "arcsec": 58.161193,
+        "test_asset": "111172",
+        "train_asset": "258301"
+      },
+      {
+        "arcsec": 69.455463,
+        "test_asset": "228724",
+        "train_asset": "228727"
+      },
+      {
+        "arcsec": 74.740101,
+        "test_asset": "241426",
+        "train_asset": "241427"
+      },
+      {
+        "arcsec": 82.727286,
+        "test_asset": "213182",
+        "train_asset": "213183"
+      },
+      {
+        "arcsec": 102.419607,
+        "test_asset": "283340",
+        "train_asset": "283339"
+      },
+      {
+        "arcsec": 114.279268,
+        "test_asset": "24011",
+        "train_asset": "248355"
+      },
+      {
+        "arcsec": 118.768596,
+        "test_asset": "285552",
+        "train_asset": "285551"
+      }
+    ]
+  },
+  "all_44352_vs_frozen_320": {
+    "training_targets": 44352,
+    "test_targets": 320,
+    "training_with_coordinates": 44352,
+    "test_with_coordinates": 320,
+    "identical_dr7_target_ids": 0,
+    "pair_count_at_or_within_arcsec": {
+      "1": 0,
+      "3": 0,
+      "5": 0,
+      "10": 0,
+      "30": 2
+    },
+    "distinct_test_targets_at_or_within_arcsec": {
+      "1": 0,
+      "3": 0,
+      "5": 0,
+      "10": 0,
+      "30": 2
+    },
+    "closest_separation_arcsec": 10.563146481189184,
+    "closest_pair": {
+      "test": {
+        "asset_id": "159294",
+        "dr7objid": "587741726580539524",
+        "ra_deg": 189.70953369140625,
+        "dec_deg": 25.14888572692871
+      },
+      "train": {
+        "asset_id": "159293",
+        "dr7objid": "587741726580539523",
+        "ra_deg": 189.70928955078125,
+        "dec_deg": 25.145959854125977
+      }
+    },
+    "closest_pairs_within_10_arcsec": []
+  },
+  "all_44352_vs_all_11088": {
+    "training_targets": 44352,
+    "test_targets": 11088,
+    "training_with_coordinates": 44352,
+    "test_with_coordinates": 11088,
+    "identical_dr7_target_ids": 0,
+    "pair_count_at_or_within_arcsec": {
+      "1": 0,
+      "3": 2,
+      "5": 6,
+      "10": 21,
+      "30": 60
+    },
+    "distinct_test_targets_at_or_within_arcsec": {
+      "1": 0,
+      "3": 2,
+      "5": 6,
+      "10": 21,
+      "30": 60
+    },
+    "closest_separation_arcsec": 2.747238846368814,
+    "closest_pair": {
+      "test": {
+        "asset_id": "132814",
+        "dr7objid": "587739610230554684",
+        "ra_deg": 164.67738342285156,
+        "dec_deg": 31.74993133544922
+      },
+      "train": {
+        "asset_id": "132815",
+        "dr7objid": "587739610230554685",
+        "ra_deg": 164.67681884765625,
+        "dec_deg": 31.749338150024414
+      }
+    },
+    "closest_pairs_within_10_arcsec": [
+      {
+        "arcsec": 2.747239,
+        "test_asset": "132814",
+        "train_asset": "132815",
+        "test_dr7objid": "587739610230554684",
+        "train_dr7objid": "587739610230554685"
+      },
+      {
+        "arcsec": 2.869983,
+        "test_asset": "156475",
+        "train_asset": "156476",
+        "test_dr7objid": "587741708866289721",
+        "train_dr7objid": "587741708866289722"
+      },
+      {
+        "arcsec": 3.753312,
+        "test_asset": "178681",
+        "train_asset": "178682",
+        "test_dr7objid": "587742615635755155",
+        "train_dr7objid": "587742615635755157"
+      },
+      {
+        "arcsec": 4.235433,
+        "test_asset": "230258",
+        "train_asset": "230257",
+        "test_dr7objid": "588017990705217834",
+        "train_dr7objid": "588017990705217833"
+      },
+      {
+        "arcsec": 4.665056,
+        "test_asset": "271750",
+        "train_asset": "226812",
+        "test_dr7objid": "588017978358169769",
+        "train_dr7objid": "588017978358169768"
+      },
+      {
+        "arcsec": 4.718013,
+        "test_asset": "219773",
+        "train_asset": "219772",
+        "test_dr7objid": "588017713125261397",
+        "train_dr7objid": "588017713125261396"
+      },
+      {
+        "arcsec": 6.426015,
+        "test_asset": "66164",
+        "train_asset": "66165",
+        "test_dr7objid": "587733398116434095",
+        "train_dr7objid": "587733398116434096"
+      },
+      {
+        "arcsec": 6.58763,
+        "test_asset": "270034",
+        "train_asset": "211823",
+        "test_dr7objid": "588017604165304332",
+        "train_dr7objid": "588017604165304330"
+      },
+      {
+        "arcsec": 7.030553,
+        "test_asset": "138227",
+        "train_asset": "138228",
+        "test_dr7objid": "587739720310653244",
+        "train_dr7objid": "587739720310653245"
+      },
+      {
+        "arcsec": 7.057064,
+        "test_asset": "213157",
+        "train_asset": "213156",
+        "test_dr7objid": "588017606293979222",
+        "train_dr7objid": "588017606293979221"
+      },
+      {
+        "arcsec": 7.161595,
+        "test_asset": "48638",
+        "train_asset": "48639",
+        "test_dr7objid": "587731889503862828",
+        "train_dr7objid": "587731889503862829"
+      },
+      {
+        "arcsec": 7.314977,
+        "test_asset": "16704",
+        "train_asset": "16705",
+        "test_dr7objid": "587726016687243364",
+        "train_dr7objid": "587726016687243365"
+      },
+      {
+        "arcsec": 7.396564,
+        "test_asset": "125873",
+        "train_asset": "125874",
+        "test_dr7objid": "587739406229110963",
+        "train_dr7objid": "587739406229110964"
+      },
+      {
+        "arcsec": 7.561546,
+        "test_asset": "9615",
+        "train_asset": "9616",
+        "test_dr7objid": "587725551731146927",
+        "train_dr7objid": "587725551731146928"
+      },
+      {
+        "arcsec": 7.781498,
+        "test_asset": "249136",
+        "train_asset": "30850",
+        "test_dr7objid": "587729158967132294",
+        "train_dr7objid": "587729158967132293"
+      },
+      {
+        "arcsec": 7.967352,
+        "test_asset": "211548",
+        "train_asset": "211549",
+        "test_dr7objid": "588017604143939618",
+        "train_dr7objid": "588017604143939619"
+      },
+      {
+        "arcsec": 8.286029,
+        "test_asset": "189283",
+        "train_asset": "189284",
+        "test_dr7objid": "587746209446756570",
+        "train_dr7objid": "587746209446756571"
+      },
+      {
+        "arcsec": 8.666909,
+        "test_asset": "64667",
+        "train_asset": "64666",
+        "test_dr7objid": "587733081345884283",
+        "train_dr7objid": "587733081345884282"
+      },
+      {
+        "arcsec": 8.869879,
+        "test_asset": "254083",
+        "train_asset": "72868",
+        "test_dr7objid": "587734621631086789",
+        "train_dr7objid": "587734621631086790"
+      },
+      {
+        "arcsec": 9.065705,
+        "test_asset": "44448",
+        "train_asset": "44449",
+        "test_dr7objid": "587731520668762156",
+        "train_dr7objid": "587731520668762157"
+      },
+      {
+        "arcsec": 9.329565,
+        "test_asset": "218437",
+        "train_asset": "218439",
+        "test_dr7objid": "588017704532443147",
+        "train_dr7objid": "588017704532443149"
+      }
+    ]
+  }
+}

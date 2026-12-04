@@ -1,0 +1,126 @@
+{
+  "checkpoint": "cpt_b77873c9-f481-4dc1-950d-fe7690406050",
+  "class_n": {
+    "A": 38,
+    "B": 48,
+    "C": 36,
+    "D": 28,
+    "E": 33,
+    "F": 39,
+    "G": 20,
+    "H": 14
+  },
+  "comparisons": {
+    "astra": {
+      "both_correct": 54,
+      "both_wrong": 88,
+      "confirmatory_eligible": true,
+      "confirmed_superiority": false,
+      "exact_two_sided_p": 0.07469253007976608,
+      "only_opponent": 67,
+      "only_qwen": 47,
+      "opponent_correct": 121,
+      "paired_bootstrap_95_pp": [
+        -15.625,
+        0.390625
+      ],
+      "qwen_correct": 101,
+      "qwen_minus_opponent_pp": -7.8125
+    },
+    "base": {
+      "both_correct": 59,
+      "both_wrong": 139,
+      "confirmatory_eligible": false,
+      "confirmed_superiority": false,
+      "exact_two_sided_p": 0.0008617822405421263,
+      "only_opponent": 16,
+      "only_qwen": 42,
+      "opponent_correct": 75,
+      "paired_bootstrap_95_pp": [
+        4.6875,
+        16.015625
+      ],
+      "qwen_correct": 101,
+      "qwen_minus_opponent_pp": 10.15625
+    },
+    "opus": {
+      "both_correct": 71,
+      "both_wrong": 80,
+      "confirmatory_eligible": false,
+      "confirmed_superiority": false,
+      "exact_two_sided_p": 1.3153673146192195e-05,
+      "only_opponent": 75,
+      "only_qwen": 30,
+      "opponent_correct": 146,
+      "paired_bootstrap_95_pp": [
+        -25.0,
+        -10.15625
+      ],
+      "qwen_correct": 101,
+      "qwen_minus_opponent_pp": -17.578125
+    }
+  },
+  "n": 256,
+  "systems": {
+    "astra": {
+      "accuracy": 0.47265625,
+      "correct": 121,
+      "correct_by_class": {
+        "A": 24,
+        "B": 41,
+        "C": 1,
+        "D": 26,
+        "E": 10,
+        "F": 6,
+        "G": 6,
+        "H": 7
+      },
+      "invalid_model_answers": 0
+    },
+    "base": {
+      "accuracy": 0.29296875,
+      "correct": 75,
+      "correct_by_class": {
+        "A": 15,
+        "B": 12,
+        "C": 6,
+        "D": 24,
+        "E": 0,
+        "F": 4,
+        "G": 3,
+        "H": 11
+      },
+      "invalid_model_answers": 0
+    },
+    "candidate": {
+      "accuracy": 0.39453125,
+      "correct": 101,
+      "correct_by_class": {
+        "A": 22,
+        "B": 7,
+        "C": 12,
+        "D": 21,
+        "E": 2,
+        "F": 23,
+        "G": 5,
+        "H": 9
+      },
+      "invalid_model_answers": 0
+    },
+    "opus": {
+      "accuracy": 0.5703125,
+      "correct": 146,
+      "correct_by_class": {
+        "A": 35,
+        "B": 37,
+        "C": 14,
+        "D": 20,
+        "E": 5,
+        "F": 24,
+        "G": 5,
+        "H": 6
+      },
+      "invalid_model_answers": 0
+    }
+  }
+}

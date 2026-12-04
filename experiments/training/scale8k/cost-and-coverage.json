@@ -1,0 +1,73 @@
+{
+  "verified_at_utc": "2026-12-03T00:13:09.809302+00:00",
+  "source": "Trajectory SDK 0.11.5 billing.list_run_costs, authenticated organization will-s-org; rechecked training run cents match saved receipt snapshot",
+  "runs": [
+    {
+      "run_id": "trn_7eddef3875f04fcc87eb8c0df9a36076",
+      "steps": 32,
+      "slots": 1024,
+      "distinct_in_run": 774,
+      "new_to_chronological_series": 774,
+      "posted_usd": 1.3105155235000001,
+      "training_usd": 0.8523006080000001,
+      "runtime_usd": 0.45821491550000004
+    },
+    {
+      "run_id": "trn_5cdb51a662bb45e9b1f57c83f6411cee",
+      "steps": 49,
+      "slots": 1568,
+      "distinct_in_run": 1331,
+      "new_to_chronological_series": 1331,
+      "posted_usd": 1.9460310405999999,
+      "training_usd": 1.315185216,
+      "runtime_usd": 0.6308458246
+    },
+    {
+      "run_id": "trn_02bd7eb127134ecd9c183e475959c67f",
+      "steps": 15,
+      "slots": 480,
+      "distinct_in_run": 480,
+      "new_to_chronological_series": 204,
+      "posted_usd": 0.6211636351,
+      "training_usd": 0.411167648,
+      "runtime_usd": 0.20999598710000003
+    }
+  ],
+  "all_steps": 96,
+  "total_slots": 3072,
+  "distinct_images": 2309,
+  "posted_training_run_cost_usd": 3.8777101992,
+  "usd_per_step": 0.040392814575,
+  "order_of_magnitude_gross_by_steps_at_batch32": {
+    "20": 0.808,
+    "64": 2.585,
+    "96": 3.878,
+    "128": 5.17,
+    "250": 10.098,
+    "1250": 50.491,
+    "1376": 55.581
+  },
+  "qualification": "Prices projected from previous image size and run settings; include runtime on training run bills. Actual unique examples depend on which samples are used. New evals, changed validation frequency and later postings can differ. SDK exposes per-run totals rather than a wallet balance.",
+  "live_options_same_spec": {
+    "benchmark_id": "bm_235b68e95d19440b972349b5f37c2cc7",
+    "algorithm": [
+      "rlcd"
+    ],
+    "batch_size": [
+      1,
+      256
+    ],
+    "num_steps": [
+      1,
+      100000
+    ],
+    "val_interval_steps": [
+      0,
+      100
+    ],
+    "max_concurrent_trajectories": [
+      1,
+      1024
+    ]
+  }
+}

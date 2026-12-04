@@ -1,0 +1,98 @@
+{
+  "author_38b": {
+    "astrosight_38b_correct": 218,
+    "astrosight_only": 130,
+    "comparison": "descriptive on the same 256 published-test images",
+    "n": 256,
+    "qwen_correct": 101,
+    "qwen_only": 13
+  },
+  "author_gpt5": {
+    "GPT5_correct": 124,
+    "n_shared": 256,
+    "published_GPT5_unscored": 0,
+    "versus_gpt5": {
+      "astra": {
+        "both_correct": 89,
+        "both_wrong": 100,
+        "exact_two_sided_p": 0.807194691367025,
+        "only_opponent": 35,
+        "only_qwen": 32,
+        "opponent_correct": 124,
+        "paired_bootstrap_95_pp": [
+          -7.421875,
+          5.078125
+        ],
+        "qwen_correct": 121,
+        "qwen_minus_opponent_pp": -1.171875
+      },
+      "base": {
+        "both_correct": 61,
+        "both_wrong": 118,
+        "exact_two_sided_p": 1.414072408794608e-08,
+        "only_opponent": 63,
+        "only_qwen": 14,
+        "opponent_correct": 124,
+        "paired_bootstrap_95_pp": [
+          -25.390625,
+          -12.890625
+        ],
+        "qwen_correct": 75,
+        "qwen_minus_opponent_pp": -19.140625
+      },
+      "candidate": {
+        "both_correct": 75,
+        "both_wrong": 106,
+        "exact_two_sided_p": 0.010582117051705276,
+        "only_opponent": 49,
+        "only_qwen": 26,
+        "opponent_correct": 124,
+        "paired_bootstrap_95_pp": [
+          -15.625,
+          -2.34375
+        ],
+        "qwen_correct": 101,
+        "qwen_minus_opponent_pp": -8.984375
+      },
+      "opus": {
+        "both_correct": 97,
+        "both_wrong": 83,
+        "exact_two_sided_p": 0.015440262020906361,
+        "only_opponent": 27,
+        "only_qwen": 49,
+        "opponent_correct": 124,
+        "paired_bootstrap_95_pp": [
+          1.953125,
+          15.234375
+        ],
+        "qwen_correct": 146,
+        "qwen_minus_opponent_pp": 8.59375
+      }
+    }
+  },
+  "forest_training_images": 774,
+  "qwen_eight_class_brier": {
+    "base": 0.951345344868024,
+    "definition": "Mean sum of eight squared probability errors per image. Lower is better.",
+    "paired_95_interval": [
+      -0.2788198104289588,
+      -0.1769261217208175
+    ],
+    "trained": 0.7240512711734706,
+    "trained_minus_base": -0.22729407369455346
+  },
+  "versus_forest": {
+    "both_correct": 68,
+    "both_wrong": 76,
+    "exact_two_sided_p": 1.6356858141740275e-05,
+    "only_opponent": 79,
+    "only_qwen": 33,
+    "opponent_correct": 147,
+    "paired_bootstrap_95_pp": [
+      -25.78125,
+      -10.15625
+    ],
+    "qwen_correct": 101,
+    "qwen_minus_opponent_pp": -17.96875
+  }
+}

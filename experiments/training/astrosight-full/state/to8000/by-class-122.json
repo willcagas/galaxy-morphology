@@ -1,0 +1,82 @@
+{
+  "A": {
+    "astra": 24,
+    "astrosight_38b_lora": 34,
+    "astrosight_8b_lora": 34,
+    "base": 15,
+    "candidate": 22,
+    "n": 38,
+    "opus": 35,
+    "trained_qwen": 34
+  },
+  "B": {
+    "astra": 41,
+    "astrosight_38b_lora": 42,
+    "astrosight_8b_lora": 42,
+    "base": 12,
+    "candidate": 7,
+    "n": 48,
+    "opus": 37,
+    "trained_qwen": 25
+  },
+  "C": {
+    "astra": 1,
+    "astrosight_38b_lora": 33,
+    "astrosight_8b_lora": 32,
+    "base": 6,
+    "candidate": 12,
+    "n": 36,
+    "opus": 14,
+    "trained_qwen": 26
+  },
+  "D": {
+    "astra": 26,
+    "astrosight_38b_lora": 22,
+    "astrosight_8b_lora": 20,
+    "base": 24,
+    "candidate": 21,
+    "n": 28,
+    "opus": 20,
+    "trained_qwen": 22
+  },
+  "E": {
+    "astra": 10,
+    "astrosight_38b_lora": 28,
+    "astrosight_8b_lora": 25,
+    "base": 0,
+    "candidate": 2,
+    "n": 33,
+    "opus": 5,
+    "trained_qwen": 22
+  },
+  "F": {
+    "astra": 6,
+    "astrosight_38b_lora": 34,
+    "astrosight_8b_lora": 30,
+    "base": 4,
+    "candidate": 23,
+    "n": 39,
+    "opus": 24,
+    "trained_qwen": 24
+  },
+  "G": {
+    "astra": 6,
+    "astrosight_38b_lora": 14,
+    "astrosight_8b_lora": 14,
+    "base": 3,
+    "candidate": 5,
+    "n": 20,
+    "opus": 5,
+    "trained_qwen": 11
+  },
+  "H": {
+    "astra": 7,
+    "astrosight_38b_lora": 11,
+    "astrosight_8b_lora": 12,
+    "base": 11,
+    "candidate": 9,
+    "n": 14,
+    "opus": 6,
+    "trained_qwen": 9
+  }
+}

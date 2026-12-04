@@ -1,0 +1,9 @@
+{
+  "predictions_sha256": "bfff114e9b897e5f3d3512c77c7cc7a839326bdf5be8d9c1d3c6f8db6ebca36d",
+  "model_sha256": "036c522883a411f2cef39a3d27a6e4827c271dd2276752bbfcd5228690ef7141",
+  "projection_sha256": "33e5874b9e1534b1ef1ad338f8aa41d02f013ee84f19a8d74d47ad857360d2ca",
+  "public_manifest_sha256": "d1e89eb03f764664431675779995a8784ba8c47f12ee79d71f9608cb3b57818a",
+  "protocol_sha256": "570afeccb28a71b457cec1e7ecfe123d1fce967606a26f390a8d01d03d8a6a94",
+  "rows": 320,
+  "elapsed_seconds": 22.65662058297312
+}

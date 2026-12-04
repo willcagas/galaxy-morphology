@@ -1,0 +1,183 @@
+{
+  "all_320": {
+    "correct": {
+      "AstroSight 38B": 268,
+      "Qwen 8000": 216,
+      "checkpoint": 206
+    },
+    "counts_by_class": {
+      "A": {
+        "AstroSight 38B": 46,
+        "Qwen 8000": 46,
+        "checkpoint": 37,
+        "n": 53
+      },
+      "B": {
+        "AstroSight 38B": 34,
+        "Qwen 8000": 19,
+        "checkpoint": 18,
+        "n": 40
+      },
+      "C": {
+        "AstroSight 38B": 53,
+        "Qwen 8000": 44,
+        "checkpoint": 42,
+        "n": 57
+      },
+      "D": {
+        "AstroSight 38B": 31,
+        "Qwen 8000": 30,
+        "checkpoint": 27,
+        "n": 37
+      },
+      "E": {
+        "AstroSight 38B": 42,
+        "Qwen 8000": 30,
+        "checkpoint": 34,
+        "n": 47
+      },
+      "F": {
+        "AstroSight 38B": 34,
+        "Qwen 8000": 28,
+        "checkpoint": 26,
+        "n": 43
+      },
+      "G": {
+        "AstroSight 38B": 22,
+        "Qwen 8000": 13,
+        "checkpoint": 16,
+        "n": 35
+      },
+      "H": {
+        "AstroSight 38B": 6,
+        "Qwen 8000": 6,
+        "checkpoint": 6,
+        "n": 8
+      }
+    },
+    "n": 320,
+    "paired_vs": {
+      "AstroSight 38B": {
+        "both_correct": 191,
+        "both_wrong": 37,
+        "exact_two_sided_p": 3.262400923439496e-11,
+        "only_opponent": 77,
+        "only_qwen": 15,
+        "opponent_correct": 268,
+        "paired_bootstrap_95_pp": [
+          -24.6875,
+          -13.750000000000002
+        ],
+        "qwen_correct": 206,
+        "qwen_minus_opponent_pp": -19.375
+      },
+      "Qwen 8000": {
+        "both_correct": 188,
+        "both_wrong": 86,
+        "exact_two_sided_p": 0.18392482137699062,
+        "only_opponent": 28,
+        "only_qwen": 18,
+        "opponent_correct": 216,
+        "paired_bootstrap_95_pp": [
+          -7.187499999999999,
+          0.9375
+        ],
+        "qwen_correct": 206,
+        "qwen_minus_opponent_pp": -3.125
+      }
+    }
+  },
+  "checkpoint": "cpt_6d0d4bb1-5855-4127-bdab-abe529cd104b",
+  "run_id": "evr_ccc054bc169b458289c14f4dae49a524",
+  "scope": "Development comparison on the previously inspected 320-item frozen panel.",
+  "scored_utc": "2026-12-03T22:37:10.929688+00:00",
+  "step": 125,
+  "without_shared_field_319": {
+    "correct": {
+      "AstroSight 38B": 267,
+      "Qwen 8000": 215,
+      "checkpoint": 205
+    },
+    "counts_by_class": {
+      "A": {
+        "AstroSight 38B": 46,
+        "Qwen 8000": 46,
+        "checkpoint": 37,
+        "n": 53
+      },
+      "B": {
+        "AstroSight 38B": 34,
+        "Qwen 8000": 19,
+        "checkpoint": 18,
+        "n": 40
+      },
+      "C": {
+        "AstroSight 38B": 53,
+        "Qwen 8000": 44,
+        "checkpoint": 42,
+        "n": 57
+      },
+      "D": {
+        "AstroSight 38B": 31,
+        "Qwen 8000": 30,
+        "checkpoint": 27,
+        "n": 37
+      },
+      "E": {
+        "AstroSight 38B": 42,
+        "Qwen 8000": 30,
+        "checkpoint": 34,
+        "n": 47
+      },
+      "F": {
+        "AstroSight 38B": 34,
+        "Qwen 8000": 28,
+        "checkpoint": 26,
+        "n": 43
+      },
+      "G": {
+        "AstroSight 38B": 22,
+        "Qwen 8000": 13,
+        "checkpoint": 16,
+        "n": 35
+      },
+      "H": {
+        "AstroSight 38B": 5,
+        "Qwen 8000": 5,
+        "checkpoint": 5,
+        "n": 7
+      }
+    },
+    "n": 319,
+    "paired_vs": {
+      "AstroSight 38B": {
+        "both_correct": 190,
+        "both_wrong": 37,
+        "exact_two_sided_p": 3.262400923439496e-11,
+        "only_opponent": 77,
+        "only_qwen": 15,
+        "opponent_correct": 267,
+        "paired_bootstrap_95_pp": [
+          -25.07836990595611,
+          -13.793103448275861
+        ],
+        "qwen_correct": 205,
+        "qwen_minus_opponent_pp": -19.435736677115987
+      },
+      "Qwen 8000": {
+        "both_correct": 187,
+        "both_wrong": 86,
+        "exact_two_sided_p": 0.18392482137699062,
+        "only_opponent": 28,
+        "only_qwen": 18,
+        "opponent_correct": 215,
+        "paired_bootstrap_95_pp": [
+          -7.210031347962382,
+          0.9404388714733543
+        ],
+        "qwen_correct": 205,
+        "qwen_minus_opponent_pp": -3.1347962382445136
+      }
+    }
+  }
+}

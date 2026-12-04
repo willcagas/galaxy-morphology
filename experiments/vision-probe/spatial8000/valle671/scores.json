@@ -1,0 +1,83 @@
+{
+  "n": 671,
+  "correct": {
+    "mean": 535,
+    "spatial": 511,
+    "specialist": 647
+  },
+  "class_support": {
+    "cigar": 96,
+    "spiral": 136,
+    "completely_round": 212,
+    "in_between": 182,
+    "edgeon": 45
+  },
+  "correct_by_class": {
+    "mean": {
+      "cigar": 73,
+      "spiral": 134,
+      "completely_round": 163,
+      "in_between": 122,
+      "edgeon": 43
+    },
+    "spatial": {
+      "cigar": 67,
+      "spiral": 133,
+      "completely_round": 160,
+      "in_between": 111,
+      "edgeon": 40
+    },
+    "specialist": {
+      "cigar": 90,
+      "spiral": 132,
+      "completely_round": 209,
+      "in_between": 175,
+      "edgeon": 41
+    }
+  },
+  "spatial_vs_specialist": {
+    "qwen_correct": 511,
+    "opponent_correct": 647,
+    "only_qwen": 11,
+    "only_opponent": 147,
+    "both_correct": 500,
+    "both_wrong": 13,
+    "qwen_minus_opponent_pp": -20.268256333830102,
+    "exact_two_sided_p": 1.5885257017954777e-31,
+    "paired_bootstrap_95_pp": [
+      -23.69597615499255,
+      -16.98956780923994
+    ]
+  },
+  "mean_vs_specialist": {
+    "qwen_correct": 535,
+    "opponent_correct": 647,
+    "only_qwen": 17,
+    "only_opponent": 129,
+    "both_correct": 518,
+    "both_wrong": 7,
+    "qwen_minus_opponent_pp": -16.691505216095383,
+    "exact_two_sided_p": 1.7104140123256645e-22,
+    "paired_bootstrap_95_pp": [
+      -19.970193740685545,
+      -13.412816691505217
+    ]
+  },
+  "spatial_vs_mean": {
+    "qwen_correct": 511,
+    "opponent_correct": 535,
+    "only_qwen": 46,
+    "only_opponent": 70,
+    "both_correct": 465,
+    "both_wrong": 90,
+    "qwen_minus_opponent_pp": -3.5767511177347244,
+    "exact_two_sided_p": 0.032272020733093106,
+    "paired_bootstrap_95_pp": [
+      -6.7064083457526085,
+      -0.44709388971684055
+    ]
+  },
+  "prediction_receipt_sha256": "68142b3b83111c821cc0d2a4c5206367b1f4d885bdea4f5b3d470482efcef499",
+  "time_for_inference_seconds": 44.14342795801349,
+  "source": "https://doi.org/10.5281/zenodo.23693139"
+}

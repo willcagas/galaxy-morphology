@@ -1,0 +1,15 @@
+{
+  "route": "Google Gemini Developer API",
+  "model": "gemini-4-carbon",
+  "manifest": "d1e89eb03f764664431675779995a8784ba8c47f12ee79d71f9608cb3b57818a",
+  "prompt_and_parser": "40fe707c330645bd41098fffd101777abbf61ff2e2ce53b302b4afdb1627f432",
+  "protocol": "175a2380f48b352734a8434bfb90d85bd699bdc664396aebbec327c38e9da317",
+  "runner": "2d71a2bc9afcdbb482442e9856ea8ad7fd03b1f9f8c78969ec3b4ad4020ca084",
+  "max_output": 8192,
+  "cap_microdollars": 5000000,
+  "original_freeze_sha256": "31a66e807f6a454a5773d31839486676d6b785a0ae5341e45655a7d1b8511f41",
+  "single_additional_attempt_for": "h-d4c824a6444f1299",
+  "prior_receipt_sha256": "0839d5e6c33773f935194b35d60bc4598e8c0ac8121ebabd99240045556c4e72",
+  "prior_cost_upper_bound_microdollars": 180224,
+  "authorization": "User approved one blind retry of the third image with its full original reserve inside $5."
+}

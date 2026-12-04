@@ -1,0 +1,29 @@
+{
+  "budget_usd_total": 2,
+  "digest": "e48b1f47604aec8d1f98657faf4d64bf59640ce48d6503a084d552afc6b771ea",
+  "ids": [
+    "h-005777959f4eaf56",
+    "h-01018bab85dd5e47",
+    "h-016a3a967aa4dc56"
+  ],
+  "image_border_px": 28,
+  "image_dimensions": [
+    280,
+    280
+  ],
+  "manifest_sha256": "acf506c34bbc61ee147d224512f0d83aef7c7baed1ce79b06e47a41377aaa696",
+  "model": "typesafe/jev-1.14",
+  "options": {
+    "image_max_pixels": 78400,
+    "trajectory_timeout_seconds": 900,
+    "val_max_concurrent_trajectories": 6,
+    "val_trajectories_per_task": 1
+  },
+  "phase": "probe",
+  "prompt_sha256": "413a6187377ffeed3b14b601527fec451f5d326aff565625c1b7f646dc263b81",
+  "request_questions": [
+    "ABCDEFGH"
+  ],
+  "selector": "sorted blind ID, first three then remaining 317",
+  "source_digest": "5481e4e0fd4df695b18255557a76b336277d5457ae066d100ad5e514fecaf7c2"
+}

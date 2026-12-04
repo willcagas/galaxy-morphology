@@ -1,0 +1,16 @@
+{
+  "idempotency_key": "galaxy320-jev-probe-e48b1f47604aec8d1f98657faf4d64bf59640ce48d6503a084d552afc6b771ea",
+  "request": {
+    "base_model_slug": "typesafe/jev-1.14",
+    "bench_id": "bm_00554b4f50524d74b96c668a1670210b",
+    "display_name": "Jev baseline frozen galaxies probe e48b1f4",
+    "options": {
+      "image_max_pixels": 78400,
+      "trajectory_timeout_seconds": 900,
+      "val_max_concurrent_trajectories": 6,
+      "val_trajectories_per_task": 1
+    },
+    "task_split": "test"
+  },
+  "run_id": "evr_73f8c37cdc6a442c8830612f493ee0dd"
+}

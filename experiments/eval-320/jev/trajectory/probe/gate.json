@@ -1,0 +1,8 @@
+{
+  "expected_total_usd": 1.2126730239999999,
+  "historical_qwen_total_usd": 0.3146164488,
+  "passed": true,
+  "posted_usd": null,
+  "projected_token_usd": 0.012673024,
+  "verified": 3
+}

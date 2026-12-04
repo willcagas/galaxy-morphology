@@ -1,0 +1,398 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "options": {
+    "algorithm": {
+      "choices": [
+        "rlcd"
+      ],
+      "default": "rlcd",
+      "default_kind": "fixed",
+      "description": "Training algorithm; omit to preserve the model default. RLCD trains decision probabilities with Brier loss against logged outcome labels.",
+      "max": null,
+      "min": null,
+      "type": "string"
+    },
+    "batch_size": {
+      "choices": null,
+      "default": 32,
+      "default_kind": "fixed",
+      "description": "Eligible task-instance groups per optimizer update.",
+      "max": 256.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "batch_timeout_seconds": {
+      "choices": null,
+      "default": 9600,
+      "default_kind": "fixed",
+      "description": "Wall-clock threshold for logging and reporting slow training batch collection. Collection continues after the threshold and reports again after each additional interval.",
+      "max": 38400.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "density_aware_training": {
+      "choices": null,
+      "default": false,
+      "default_kind": "fixed",
+      "description": "Train each task at four output-token budgets, with group_size trajectories per budget. Turns on train_on_truncation, which must stay true except when resuming a checkpoint with its training state. batch_size sets the total number of task groups per batch; each budget counts as a separate group. Learn more: https://www.trajectory.ai/field-notes/intelligence-density",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "group_size": {
+      "choices": null,
+      "default": 8,
+      "default_kind": "fixed",
+      "description": "Trajectories generated for each training instance; GSPO and GRPO require at least 2.",
+      "max": 32.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "image_max_pixels": {
+      "choices": null,
+      "default": null,
+      "default_kind": "fixed",
+      "description": "Downscale input images above this many pixels, keeping their aspect ratio, before the model reads them. Fewer pixels cost fewer image tokens. null uses the model's default; a checkpoint evaluation keeps the cap its training run used unless this is set.",
+      "max": 16777216.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "learning_rate": {
+      "choices": null,
+      "default": 0.0001,
+      "default_kind": "fixed",
+      "description": "Base optimizer learning rate.",
+      "max": 0.01,
+      "min": 1e-08,
+      "type": "number"
+    },
+    "lr_hold_steps": {
+      "choices": null,
+      "default": 135,
+      "default_kind": "fixed",
+      "description": "Training steps to hold the base rate after warmup, including skipped updates, before cosine decay.",
+      "max": 100000.0,
+      "min": 0.0,
+      "type": "integer"
+    },
+    "lr_min_ratio": {
+      "choices": null,
+      "default": 0.1,
+      "default_kind": "fixed",
+      "description": "Cosine decay floor as a fraction of the base learning rate.",
+      "max": 1.0,
+      "min": 0.0,
+      "type": "number"
+    },
+    "lr_warmup_steps": {
+      "choices": null,
+      "default": 15,
+      "default_kind": "fixed",
+      "description": "Reported training steps used for warmup, including skipped optimizer updates.",
+      "max": 100000.0,
+      "min": 0.0,
+      "type": "integer"
+    },
+    "max_concurrent_trajectories": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Maximum active training trajectories. null uses batch_size \u00d7 group_size \u00d7 2, allowing 2\u00d7 batch oversampling for throughput and asynchronous RL. Recommended: set above batch_size \u00d7 group_size to keep collection ahead of training.",
+      "max": 1024.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "max_output_tokens_per_trajectory": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Maximum output tokens across one trajectory, including after context compaction. null uses the model\u2019s maximum supported context length.",
+      "max": 2097152.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "max_output_tokens_per_turn": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Maximum output tokens per model response. null uses the model\u2019s maximum, bounded by remaining context.",
+      "max": 262142.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "max_staleness": {
+      "choices": null,
+      "default": 3,
+      "default_kind": "fixed",
+      "description": "Maximum optimizer steps a training rollout\u2019s starting policy may trail the current policy. Older in-flight rollouts are cancelled and older completed rollouts are discarded; 0 trains only on rollouts started from the current policy.",
+      "max": 100.0,
+      "min": 0.0,
+      "type": "integer"
+    },
+    "max_turns_per_trajectory": {
+      "choices": null,
+      "default": 200,
+      "default_kind": "fixed",
+      "description": "Maximum agent and environment turns allowed in each trajectory.",
+      "max": 2000.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "min_trajectories_per_group": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Minimum eligible trajectories per training group. null uses half of group_size, rounded down.",
+      "max": 32.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "num_steps": {
+      "choices": null,
+      "default": 100,
+      "default_kind": "fixed",
+      "description": "Number of optimizer steps to run.",
+      "max": 100000.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "reasoning_effort": {
+      "choices": [
+        "off",
+        "on"
+      ],
+      "default": null,
+      "default_kind": "computed",
+      "description": "Model reasoning effort. null selects the lowest supported thinking level; off disables thinking where supported. Levels: minimal, low, medium, high, xhigh, max, depending on the model. Qwen3.5-4B, Qwen3.6-35B-A3B, Qwen3.5-397B-A17B, and Nemotron-3.5-Lightning-30B-A3B support only on/off; null selects on.",
+      "max": null,
+      "min": null,
+      "type": "string"
+    },
+    "temperature": {
+      "choices": null,
+      "default": 1.0,
+      "default_kind": "fixed",
+      "description": "Sampling temperature; defaults to 1.0.",
+      "max": 2.0,
+      "min": 0.0,
+      "type": "number"
+    },
+    "top_k": {
+      "choices": null,
+      "default": -1,
+      "default_kind": "fixed",
+      "description": "Sample from the top k tokens; -1 disables the limit, and null preserves the model default.",
+      "max": null,
+      "min": -1.0,
+      "type": "integer"
+    },
+    "top_p": {
+      "choices": null,
+      "default": 1.0,
+      "default_kind": "fixed",
+      "description": "Nucleus sampling probability; null preserves the model default.",
+      "max": 1.0,
+      "min": 0.0,
+      "type": "number"
+    },
+    "train_on_all_fail": {
+      "choices": null,
+      "default": true,
+      "default_kind": "fixed",
+      "description": "Train on groups whose eligible rewards are all at or below zero; false excludes them.",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "train_on_all_pass": {
+      "choices": null,
+      "default": true,
+      "default_kind": "fixed",
+      "description": "Train on groups whose eligible rewards are all at or above one; false excludes them.",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "train_on_error": {
+      "choices": null,
+      "default": false,
+      "default_kind": "fixed",
+      "description": "Train on errored trajectories, including execution errors, grading errors, and missing grades, with reward 0.",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "train_on_timeout": {
+      "choices": null,
+      "default": false,
+      "default_kind": "fixed",
+      "description": "Include timed-out trajectories in training, with reward 0. Defaults to false; set to true to discourage reward hacking through timed-out submissions.",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "train_on_truncation": {
+      "choices": null,
+      "default": false,
+      "default_kind": "fixed",
+      "description": "Include trajectories that hit token or turn limits in training, with reward 0. Defaults to false, or true with density_aware_training; set to true to discourage reward hacking through truncated submissions.",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "train_on_zero_advantage": {
+      "choices": null,
+      "default": true,
+      "default_kind": "fixed",
+      "description": "Train on groups with identical eligible rewards; false excludes them.",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "trajectory_timeout_seconds": {
+      "choices": null,
+      "default": 7200,
+      "default_kind": "fixed",
+      "description": "Maximum execution seconds per trajectory, including grading. Excludes queueing and sandbox startup. Collection timeouts must cover this budget.",
+      "max": 36000.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "val_enabled": {
+      "choices": null,
+      "default": true,
+      "default_kind": "fixed",
+      "description": "Enable validation during training.",
+      "max": null,
+      "min": null,
+      "type": "boolean"
+    },
+    "val_final_wait_timeout_seconds": {
+      "choices": null,
+      "default": 7200,
+      "default_kind": "fixed",
+      "description": "Maximum seconds to wait for outstanding validation rounds at training end.",
+      "max": null,
+      "min": 0.0,
+      "type": "number"
+    },
+    "val_interval_steps": {
+      "choices": null,
+      "default": 1,
+      "default_kind": "fixed",
+      "description": "Training steps between validations; 0 disables validation.",
+      "max": 100.0,
+      "min": 0.0,
+      "type": "integer"
+    },
+    "val_max_concurrent_trajectories": {
+      "choices": null,
+      "default": 50,
+      "default_kind": "fixed",
+      "description": "Maximum number of validation trajectories running concurrently.",
+      "max": null,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "val_max_output_tokens_per_trajectory": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Maximum output tokens across one validation trajectory. null inherits training defaults.",
+      "max": 2097152.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "val_max_output_tokens_per_turn": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Maximum output tokens per turn in each validation trajectory. null inherits training defaults.",
+      "max": 262142.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "val_max_turns_per_trajectory": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Maximum agent and environment turns per validation trajectory. null inherits training defaults.",
+      "max": 2000.0,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "val_num_tasks": {
+      "choices": null,
+      "default": 50,
+      "default_kind": "fixed",
+      "description": "Maximum distinct tasks per evaluation. Standalone evals run every task in the selected scope when omitted.",
+      "max": null,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "val_reasoning_effort": {
+      "choices": [
+        "off",
+        "on"
+      ],
+      "default": null,
+      "default_kind": "computed",
+      "description": "Validation reasoning effort. null inherits training defaults. Supports the same model-specific levels and on/off options as reasoning_effort.",
+      "max": null,
+      "min": null,
+      "type": "string"
+    },
+    "val_temperature": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Validation sampling temperature. null inherits training defaults.",
+      "max": 2.0,
+      "min": 0.0,
+      "type": "number"
+    },
+    "val_top_k": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Validation top-k token limit. null inherits training defaults; -1 disables it.",
+      "max": null,
+      "min": -1.0,
+      "type": "integer"
+    },
+    "val_top_p": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Validation nucleus sampling probability. null inherits training defaults.",
+      "max": 1.0,
+      "min": 0.0,
+      "type": "number"
+    },
+    "val_trajectories_per_task": {
+      "choices": null,
+      "default": 1,
+      "default_kind": "fixed",
+      "description": "Number of trajectories generated for each task in a validation round.",
+      "max": null,
+      "min": 1.0,
+      "type": "integer"
+    },
+    "val_trajectory_timeout_seconds": {
+      "choices": null,
+      "default": null,
+      "default_kind": "computed",
+      "description": "Maximum execution seconds per validation trajectory, including grading. null inherits training defaults.",
+      "max": 36000.0,
+      "min": 1.0,
+      "type": "integer"
+    }
+  },
+  "plans_validated": [
+    "initial",
+    "nominal-pass"
+  ],
+  "reference_benchmark_id": "bm_235b68e95d19440b972349b5f37c2cc7",
+  "target_spec_options_rechecked_on_launch": true,
+  "verified_at_utc": "2026-12-03T00:22:38.990286+00:00"
+}
