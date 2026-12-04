@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Galaxy Field Test</title>
+<title>Can you beat the models? · Galaxy quiz</title>
+<meta name="description" content="Classify ten real galaxies, then see what a post-trained Qwen 4B and three frontier models said about the same photos.">
+<meta property="og:title" content="Can you beat the models?">
+<meta property="og:description" content="Classify ten real galaxies, then see what a post-trained Qwen 4B and three frontier models said about the same photos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://beat-the-models.vercel.app/">
+<meta property="og:image" content="https://beat-the-models.vercel.app/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://beat-the-models.vercel.app/thumb.png">
 <link rel="artifact-thumbnail" href="thumb.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +72,7 @@ button{font:inherit;color:inherit}
 </style>
 <header class="band top"><div class="wrap head">
 <div>
-<h1>Galaxy field test</h1>
+<h1>Can you beat the models?</h1>
 <p class="dek">Classify ten of the 79 galaxies in this demo, then see what Qwen 4B post-trained on Trajectory, Gemini 4 Carbon, Claude Opus 5.5 and GPT-6 Astra said about the same image.</p>
 </div>
 <ul class="board" id="board" aria-live="polite"></ul>
@@ -241,7 +251,7 @@ function reveal(){
   $('#next').onclick=next;
   requestAnimationFrame(()=>requestAnimationFrame(()=>$('#probs')?.classList.add('on')));
 }
-function shareText(t){return `I classified ${N} galaxies on the Galaxy Field Test and got ${t.me}/${N}. Qwen3.5-4B post-trained on @trajectorylabs got ${t.q}/${N} on the same galaxies; Gemini 4 Carbon ${t.g}, Claude Opus 5.5 ${t.o}, GPT-6 Astra ${t.a}.`}
+function shareText(t){return `I took the galaxy quiz at beat-the-models.vercel.app and got ${t.me}/${N}. Qwen3.5-4B post-trained on @trajectorylabs got ${t.q}/${N} on the same galaxies; Gemini 4 Carbon ${t.g}, Claude Opus 5.5 ${t.o}, GPT-6 Astra ${t.a}.`}
 function finish(){
   const t=tally();
   const list=[['me','You',t.me],['q','Qwen 4B, post-trained',t.q],['g','Gemini 4 Carbon',t.g],['o','Claude Opus 5.5',t.o],['a','GPT-6 Astra',t.a],['b','Qwen 4B, before training',t.b]].sort((x,y)=>y[2]-x[2]);

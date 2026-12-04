@@ -6,7 +6,7 @@
 
 Needs the Inter and Jost fonts installed locally (Google Fonts). The galaxy
 thumbnails are read from ../fieldtest/site/img, so build that first.
-out/post9_try_it.png is a cropped screenshot of the field test page, not a
+out/post9_try_it.png is a cropped screenshot of the quiz page, not a
 rendered figure.
 """
 import asyncio
