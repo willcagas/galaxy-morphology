@@ -1,4 +1,4 @@
-"""Build the galaxy quiz page (beat-the-models.vercel.app).
+"""Build the galaxy quiz page (galaxy-morphology.vercel.app).
 
     python build.py                  # site/index.html from template.html + data.json
     python build.py --images DIR     # also rebuild site/img from the 224px originals

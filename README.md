@@ -34,7 +34,7 @@ The training and test sets shared no SDSS object IDs. One pair of cutouts shows 
 
 ## Repo
 
-- **Try the quiz.** Play it at [beat-the-models.vercel.app](https://beat-the-models.vercel.app), or open [fieldtest/site/index.html](fieldtest/site/index.html) from a local copy. Each game draws 10 images from a curated pool of 79. The model answers are saved, so playing needs no API key.
+- **Try the quiz.** Play it at [galaxy-morphology.vercel.app](https://galaxy-morphology.vercel.app), or open [fieldtest/site/index.html](fieldtest/site/index.html) from a local copy. Each game draws 10 images from a curated pool of 79. The model answers are saved, so playing needs no API key.
 - **Verify the results.** From the repo root, run `python3 experiments/eval-320/verify_results.py` to score the published answers offline. Run `python3 experiments/eval-320/render_numbers.py` to rebuild the detailed results document.
 - **Explore the experiments.** The [experiment guide](experiments/README.md) links the training setup, evaluation and saved records. The full image dataset and raw API responses are excluded. The quiz includes its own photos.
 - **Rebuild the presentation.** Run `python3 fieldtest/build.py` for the quiz. [figures/render.py](figures/render.py) rebuilds the seven HTML-based figures with Playwright and Chromium. The quiz screenshot is supplied separately.
