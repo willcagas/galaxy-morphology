@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Galaxy Morphology</title>
-<meta name="description" content="Classify ten real galaxies, then see what a post-trained Qwen 4B and three frontier models said about the same photos.">
-<meta property="og:title" content="Galaxy Morphology">
-<meta property="og:description" content="Classify ten real galaxies, then see what a post-trained Qwen 4B and three frontier models said about the same photos.">
+<title>Galaxy morphology quiz</title>
+<meta name="description" content="Pick the shape of ten galaxies, then see how a post-trained Qwen 4B and three frontier models answered.">
+<meta property="og:title" content="Galaxy morphology quiz">
+<meta property="og:description" content="Pick the shape of ten galaxies, then see how a post-trained Qwen 4B and three frontier models answered.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://galaxy-morphology.vercel.app/">
 <meta property="og:image" content="https://galaxy-morphology.vercel.app/thumb.png">
@@ -58,22 +58,23 @@ button{font:inherit;color:inherit}
 </svg>
 
 <style>
-.top{padding-bottom:20px}
-.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end}
-.head h1{font-size:clamp(34px,5vw,52px)}
-.dek{color:var(--mute);margin:10px 0 0;max-width:62ch}
-.board{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;margin:0;padding:0;list-style:none}
-.board li{background:var(--p1);border:1px solid var(--line);border-radius:8px;padding:6px 12px;display:grid;line-height:1.2;min-width:86px}
-.board small{color:var(--mute);font-size:13px}
-.board b{font:500 22px/1.1 Jost,sans-serif}
-.board .me{border-color:#4a4a5a}.board .q b{color:var(--hot)}
-@media(max-width:860px){.head{grid-template-columns:1fr}.board{justify-content:flex-start}}
-@media(max-width:600px){.board li{min-width:0;padding:5px 9px}.board b{font-size:18px}.top{padding-top:22px;padding-bottom:16px}.dek{font-size:15px;margin-top:8px}}
+.top{padding-top:clamp(22px,3vw,40px);padding-bottom:20px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 32px}
+.head>div{flex:1 1 380px}
+.head h1{font-size:clamp(30px,3.6vw,44px)}
+.dek{color:var(--mute);margin:8px 0 0;max-width:60ch}
+.board{display:flex;flex:none;margin:0;padding:0;list-style:none;background:var(--p1);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.board li{display:grid;padding:7px 14px;line-height:1.25;border-left:1px solid var(--line)}
+.board li:first-child{border-left:0}
+.board small{color:var(--mute);font-size:12px;white-space:nowrap}
+.board b{font:500 20px/1.15 Jost,sans-serif}
+.board .me{background:var(--p2)}.board .q b{color:var(--hot)}
+@media(max-width:600px){.board{width:100%}.board li{flex:1 1 0;padding:6px 8px}.board b{font-size:17px}.dek{font-size:15px}}
 </style>
 <header class="band top"><div class="wrap head">
 <div>
-<h1>Galaxy morphology</h1>
-<p class="dek">Classify ten of the 79 galaxies in this demo, then see what Qwen 4B post-trained on Trajectory, Gemini 4 Carbon, Claude Opus 5.5 and GPT-6 Astra said about the same image.</p>
+<h1>Galaxy morphology quiz</h1>
+<p class="dek">Pick the shape of ten galaxies, then see how a post-trained Qwen 4B and three frontier models answered.</p>
 </div>
 <ul class="board" id="board" aria-live="polite"></ul>
 </div></header>
@@ -132,33 +133,32 @@ button{font:inherit;color:inherit}
 </div></main>
 
 <style>
-.verd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;margin-bottom:16px}
-.verd .gl{width:52px;height:52px;grid-row:span 2}
-.verd p{margin:0;color:var(--mute);font-size:14px}
-.verd h2{margin:0}
-.you{margin:0 0 14px;font-size:15px;padding:10px 12px;border-radius:8px;background:var(--p1);border:1px solid var(--line)}
-.you.ok{border-color:#3d4f7c}.you.no{border-style:dashed}
-.ans{list-style:none;margin:0 0 18px;padding:0;border-top:1px solid var(--line)}
-.ans li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 22px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
-.ans .mp{display:flex;align-items:center;gap:6px;color:var(--mute)}
+.verd{display:flex;gap:14px;align-items:center;margin-bottom:20px}
+.verd .gl{width:52px;height:52px}
+.verd p{margin:0 0 4px;color:var(--mute);font-size:14px}
+.sec{font:600 12px/1.3 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:0 0 8px}
+.ans{list-style:none;margin:0 0 22px;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.ans li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr) 18px;gap:12px;align-items:center;padding:8px 12px;font-size:15px;border-top:1px solid var(--line)}
+.ans li:first-child{border-top:0}
+.ans .me{background:var(--p2)}.ans .me .mn{font-weight:600}
+.ans .mp{display:flex;align-items:center;gap:8px;color:var(--mute)}
 .ans .ok .mp{color:var(--ink)}
 .ans .mk{text-align:right;font-weight:600}
-.ans .ok .mk{color:var(--blue)}.ans .no .mk{color:var(--dim)}
-.ans .q .mn{color:var(--hot);font-weight:600}
-.ans .b{opacity:.7}
-.conf{color:var(--dim);font-size:13px;margin-left:2px}
-.probs{margin-bottom:18px}
-.probs h3{font:600 14px/1.3 Inter,sans-serif;letter-spacing:0;color:var(--mute);margin:0 0 8px}
-.pr{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:13px;color:var(--mute);height:22px}
-.pr.tr{color:var(--ink);font-weight:600}
-.tk{position:relative;height:10px;background:var(--p2);border-radius:2px}
-.tk i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--hot);border-radius:2px;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.ans .ok .mk{color:var(--blue)}.ans .no .mk{color:#ff9aaf}
+.ans .q .mn{color:var(--hot)}
+.ans .b .mn{color:var(--mute)}
+.probs{margin-bottom:22px}
+.pt,.pr{display:grid;grid-template-columns:8em minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:center;padding:0 10px;margin:0 -10px}
+.pt{font-size:12px;color:var(--dim);margin-bottom:2px}.pt .po{color:var(--hot)}
+.pr{height:26px;font-size:13px;white-space:nowrap;color:var(--mute);border-radius:6px}
+.pr.tr{background:var(--p1);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font-weight:600}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) 2.6em;gap:8px;align-items:center}
+.pc b{text-align:right;font-weight:500}
+.tk{position:relative;height:8px;background:var(--p2);border-radius:2px;overflow:hidden}
+.tk i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:2px;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.bl .tk i{background:#77738a}.po .tk i{background:var(--hot)}
 .on .tk i{width:var(--w)}
-.tk em{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:#d9d6e3}
-.pr b{text-align:right;font-weight:500}
-.lg{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--dim);font-size:13px;margin-top:6px}
-.lg i{display:inline-block;width:12px;height:8px;background:var(--hot);border-radius:2px;margin-right:5px}
-.lg em{display:inline-block;width:2px;height:12px;background:#d9d6e3;margin-right:6px;vertical-align:-2px}
+@media(max-width:600px){.ans li{gap:8px;padding:8px 10px;font-size:14px}.pt,.pr{grid-template-columns:7.8em minmax(0,1fr) minmax(0,1fr);gap:10px}.pc{gap:6px}}
 .go{background:var(--ink);color:var(--bg);border:0;border-radius:8px;padding:12px 22px;min-height:48px;font-weight:600;cursor:pointer}
 .go:hover{background:#fff}
 .go.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
@@ -166,7 +166,7 @@ button{font:inherit;color:inherit}
 .row small{color:var(--dim);font-size:13px}
 .fin h2{font-size:clamp(30px,3.4vw,44px)}
 .fl{list-style:none;padding:0;margin:16px 0}
-.fl li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:5px 0;font-size:15px}
+.fl li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.5em;gap:10px;align-items:center;padding:5px 0;font-size:15px}
 .fl .tk{height:12px}.fl .tk i{background:#5b5970;width:var(--w)}.fl .q .tk i{background:var(--hot)}.fl .me .tk i{background:var(--ink)}
 .fl b{text-align:right;font-weight:500}
 .th{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:0 0 16px}
@@ -181,7 +181,7 @@ button{font:inherit;color:inherit}
 .foot{border-top:1px solid var(--line);color:var(--dim);font-size:13px}
 .foot p{margin:0}
 </style>
-<footer class="band foot"><div class="wrap"><p>Images: Sloan Digital Sky Survey. Labels: <a href="https://doi.org/10.1093/mnras/stt1458">Galaxy Zoo 2</a> via <a href="https://huggingface.co/datasets/kk1999ddk/galaxy-morphology-classification">AstroSight</a>. Built by <a href="https://wcagas.com">Will Cagas</a>.</p></div></footer>
+<footer class="band foot"><div class="wrap"><p>Images: Sloan Digital Sky Survey. Labels: <a href="https://doi.org/10.1093/mnras/stt1458">Galaxy Zoo 2</a> via <a href="https://huggingface.co/datasets/kk1999ddk/galaxy-morphology-classification">AstroSight</a>.</p></div></footer>
 
 <script>
 {
@@ -190,12 +190,12 @@ const SH=['A','B','C','D','E','F','G','H'];
 const NAME={A:'Round elliptical',B:'In-between elliptical',C:'Cigar-shaped elliptical',D:'Edge-on disk',E:'Barred spiral',F:'Unbarred spiral',G:'Irregular',H:'Merger'};
 const SHORT={A:'Round',B:'In-between',C:'Cigar',D:'Edge-on',E:'Barred spiral',F:'Unbarred spiral',G:'Irregular',H:'Merger'};
 const HINT={A:'Smooth and circular',B:'Smooth, a little oval',C:'Smooth and very stretched',D:'A disk seen side-on',E:'Arms and a bar through the core',F:'Arms, no bar',G:'No clear structure',H:'Two galaxies colliding'};
-const M=[{k:'q',n:'Qwen 4B, post-trained',s:'Qwen 4B'},{k:'g',n:'Gemini 4 Carbon',s:'Gemini'},{k:'o',n:'Claude Opus 5.5',s:'Opus'},{k:'a',n:'GPT-6 Astra',s:'Astra'},{k:'b',n:'Qwen 4B, before training',s:'Base Qwen'}];
+const M=[{k:'q',n:'Qwen3.5-4B, post-trained',s:'Qwen 4B'},{k:'g',n:'Gemini 4 Carbon',s:'Gemini 4'},{k:'o',n:'Claude Opus 5.5',s:'Opus 5.5'},{k:'a',n:'GPT-6 Astra',s:'GPT-6'},{k:'b',n:'Qwen3.5-4B, baseline',s:'Qwen 4B base'}];
 const N=10;
 const $=s=>document.querySelector(s);
 const gl=(k,c='')=>`<svg class="gl ${c}" viewBox="0 0 40 40" aria-hidden="true"><use href="#g${k}"/></svg>`;
 const hd=r=>`img/hd/${r.id}.webp`, raw=r=>`img/raw/${r.id}.jpg`;
-const pct=x=>Math.round(x*100)+'%';
+const pct=x=>x<.005?'<1%':Math.round(x*100)+'%';
 let S={deck:[],i:0,picks:[],stage:'ask',raw:false};
 
 function deal(){
@@ -212,7 +212,8 @@ function tally(){
 }
 function board(){
   const t=tally(),n=S.picks.length;
-  const items=[['me','You',t.me],['q','Qwen 4B',t.q],['g','Gemini',t.g],['o','Opus',t.o],['a','Astra',t.a]];
+  const sm=matchMedia('(max-width:600px)').matches;
+  const items=[['me','You',t.me],['q',sm?'Qwen 4B':'Qwen3.5-4B, post-trained',t.q],['g',sm?'Gemini 4':'Gemini 4 Carbon',t.g],['o',sm?'Opus 5.5':'Claude Opus 5.5',t.o],['a',sm?'GPT-6':'GPT-6 Astra',t.a]];
   $('#board').innerHTML=items.map(([k,l,v])=>`<li class="${k}"><small>${l}</small><b class="tn">${v}/${n}</b></li>`).join('');
 }
 function setImg(){
@@ -222,7 +223,7 @@ function setImg(){
   $('#img').alt=S.stage==='ask'?'Galaxy to classify':`Galaxy labelled ${NAME[r.t]}`;
   $('#cat').textContent='GZ2 '+r.src;
   const sm=matchMedia('(max-width:600px)').matches;
-  $('#capx').textContent=S.raw?(sm?'Exactly what the models saw, 224 px.':'Original 224 × 224 JPEG used for the model comparisons shown here.'):(sm?'Upscaled for display. Models saw 224 px.':'Cleaned and upscaled 4× for display. The models shown here saw the original 224 × 224 JPEG.');
+  $('#capx').textContent=S.raw?(sm?'what the models saw':'the 224 px image the models saw'):(sm?'upscaled 4×':'upscaled 4× · models saw 224 px');
   const b=$('#tog');b.setAttribute('aria-pressed',S.raw);b.textContent=S.raw?(sm?'Cleaned view':'Show the cleaned view'):(sm?'Model’s view':'Show what the models saw');
   const nx=D[S.deck[S.i+1]];if(nx){const im=new Image();im.src=hd(nx)}
 }
@@ -236,32 +237,35 @@ function render(){
 }
 function choose(k){if(S.stage!=='ask')return;S.picks[S.i]=k;S.stage='reveal';render();$('#next')?.focus({preventScroll:true})}
 function next(){if(S.stage!=='reveal')return;if(S.i<N-1){S.i++;S.stage='ask'}else S.stage='done';render();if(S.stage==='ask'){document.querySelector('.ch')?.focus({preventScroll:true});if(matchMedia('(max-width:820px)').matches)$('#finder').scrollIntoView({behavior:'smooth',block:'start'})}}
-function probRows(p,b,t){
-  return SH.map((k,i)=>`<div class="pr${k===t?' tr':''}"><span>${SHORT[k]}</span><span class="tk"><i style="--w:${(p[i]*100).toFixed(1)}%"></i>${b?`<em style="left:${(b[i]*100).toFixed(1)}%"></em>`:''}</span><b class="tn">${pct(p[i])}</b></div>`).join('');
+function probRows(b,p,t){
+  const cell=(v,c)=>`<span class="pc ${c}"><span class="tk"><i style="--w:${(v*100).toFixed(1)}%"></i></span><b class="tn">${pct(v)}</b></span>`;
+  return SH.map((k,i)=>`<div class="pr${k===t?' tr':''}"><span>${SHORT[k]}</span>${cell(b[i],'bl')}${cell(p[i],'po')}</div>`).join('');
 }
 function reveal(){
-  const r=cur(),me=S.picks[S.i],ok=me===r.t;
-  const rows=M.map(m=>{const p=r[m.k],c=p===r.t,cf=m.k==='q'?`<span class="conf">${pct(r.qp[SH.indexOf(p)])}</span>`:'';
-    return `<li class="${c?'ok':'no'} ${m.k}"><span class="mn">${m.n}</span><span class="mp">${gl(p,'sm')}<span>${SHORT[p]} ${cf}</span></span><span class="mk" aria-label="${c?'correct':'wrong'}">${c?'✓':'✗'}</span></li>`}).join('');
-  $('#rev').innerHTML=`<div class="verd">${gl(r.t)}<p>Galaxy ${S.i+1} of ${N} · Galaxy Zoo volunteers called it</p><h2>${NAME[r.t]}</h2></div>
-<p class="you ${ok?'ok':'no'}">${ok?'You got it ✓':'You said '+NAME[me]+' ✗'}</p>
+  const r=cur(),me=S.picks[S.i],sm=matchMedia('(max-width:600px)').matches;
+  const line=(k,name,p)=>{const c=p===r.t;return `<li class="${k} ${c?'ok':'no'}"><span class="mn">${name}</span><span class="mp">${gl(p,'sm')}<span>${SHORT[p]}</span></span><span class="mk" aria-label="${c?'correct':'wrong'}">${c?'✓':'✗'}</span></li>`};
+  const rows=line('me','You',me)+M.map(m=>line(m.k,sm?m.s:m.n,r[m.k])).join('');
+  $('#rev').innerHTML=`<div class="verd">${gl(r.t)}<div><p>${sm?'':`Galaxy ${S.i+1} of ${N} · `}Galaxy Zoo volunteers called it</p><h2>${NAME[r.t]}</h2></div></div>
+<h3 class="sec">Answers</h3>
 <ul class="ans">${rows}</ul>
-<div class="probs" id="probs"><h3>Qwen's probability for each shape</h3>${probRows(r.qp,r.bp,r.t)}<div class="lg"><span><i></i>after training</span><span><em></em>before training</span></div></div>
+<div class="probs" id="probs"><h3 class="sec">Qwen3.5-4B probability for each shape</h3>
+<div class="pt"><span></span><span class="bl">Baseline</span><span class="po">Post-trained</span></div>
+${probRows(r.bp,r.qp,r.t)}</div>
 <div class="row"><button class="go" id="next">${S.i<N-1?'Next galaxy':'See your score'}</button><small>or press Enter</small></div>`;
   $('#next').onclick=next;
   requestAnimationFrame(()=>requestAnimationFrame(()=>$('#probs')?.classList.add('on')));
 }
-function shareText(t){return `I classified ${N} galaxies at galaxy-morphology.vercel.app and got ${t.me}/${N}. Qwen3.5-4B post-trained on @trajectorylabs got ${t.q}/${N} on the same galaxies; Gemini 4 Carbon ${t.g}, Claude Opus 5.5 ${t.o}, GPT-6 Astra ${t.a}.`}
+function shareText(t){return `I classified ${N} galaxies at galaxy-morphology.vercel.app and got ${t.me}/${N}. A post-trained Qwen3.5-4B got ${t.q}/${N} on the same galaxies; Gemini 4 Carbon ${t.g}, Claude Opus 5.5 ${t.o}, GPT-6 Astra ${t.a}.`}
 function finish(){
   const t=tally();
-  const list=[['me','You',t.me],['q','Qwen 4B, post-trained',t.q],['g','Gemini 4 Carbon',t.g],['o','Claude Opus 5.5',t.o],['a','GPT-6 Astra',t.a],['b','Qwen 4B, before training',t.b]].sort((x,y)=>y[2]-x[2]);
+  const list=[['me','You',t.me],['q','Qwen3.5-4B, post-trained',t.q],['g','Gemini 4 Carbon',t.g],['o','Claude Opus 5.5',t.o],['a','GPT-6 Astra',t.a],['b','Qwen3.5-4B, baseline',t.b]].sort((x,y)=>y[2]-x[2]);
   const th=S.deck.map((ix,r)=>{const row=D[ix],c=S.picks[r]===row.t;return `<div class="${c?'ok':'no'}"><img src="${hd(row)}" alt="${NAME[row.t]}" loading="lazy"><span>${c?'✓':'✗'}</span></div>`}).join('');
   $('#fin').innerHTML=`<div class="fin"><p class="k">Ten galaxies done</p><h2>You got ${t.me} of ${N}</h2>
 <ul class="fl">${list.map(([k,l,v])=>`<li class="${k}"><span>${l}</span><span class="tk"><i style="--w:${v/N*100}%"></i></span><b class="tn">${v}/${N}</b></li>`).join('')}</ul>
 <div class="th">${th}</div>
 <div class="row"><button class="go" id="again">Play ten more</button><button class="go alt" id="copy">Copy my result</button></div>
 <p class="share" id="sh"></p>
-<p class="k" style="margin-top:14px">This game draws from 79 examples. Accuracy on all 320 test galaxies: Qwen 4B 67.5%, Gemini 4 Carbon 53.1%, Claude Opus 5.5 47.8%, GPT-6 Astra 41.9%.</p></div>`;
+<p class="k" style="margin-top:14px">This game draws from 79 examples. Top-1 accuracy on all 320 test galaxies: Qwen3.5-4B post-trained 67.5%, Gemini 4 Carbon 53.1%, Claude Opus 5.5 47.8%, GPT-6 Astra 41.9%.</p></div>`;
   $('#sh').textContent=shareText(t);
   $('#again').onclick=()=>{deal();$('#play').scrollIntoView({behavior:'smooth',block:'start'})};
   $('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(shareText(t));b.textContent='Copied'}catch(err){b.textContent='Select the text below'}};
